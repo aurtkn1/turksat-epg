@@ -2367,55 +2367,55 @@
   <programme start="20261127215000 +0000" stop="20261127220000 +0000" channel="turksatkablo-44">
     <title lang="tr">Reklam + Tanıtım</title>
   </programme>
-  <programme start="20261127220000 +0000" stop="20261128040000 +0000" channel="turksatkablo-44">
+  <programme start="20261127220000 +0000" stop="20261128043000 +0000" channel="turksatkablo-44">
     <title lang="tr">Gece Bülteni</title>
   </programme>
-  <programme start="20261128040000 +0000" stop="20261128045000 +0000" channel="turksatkablo-44">
+  <programme start="20261128043000 +0000" stop="20261128043700 +0000" channel="turksatkablo-44">
+    <title lang="tr">Reklam</title>
+  </programme>
+  <programme start="20261128043700 +0000" stop="20261128050000 +0000" channel="turksatkablo-44">
+    <title lang="tr">Bir Zamanlar Kıbrıs</title>
+  </programme>
+  <programme start="20261128050000 +0000" stop="20261128055000 +0000" channel="turksatkablo-44">
     <title lang="tr">Çizgi Film</title>
   </programme>
-  <programme start="20261128045000 +0000" stop="20261128050000 +0000" channel="turksatkablo-44">
+  <programme start="20261128055000 +0000" stop="20261128060000 +0000" channel="turksatkablo-44">
     <title lang="tr">Reklam</title>
   </programme>
-  <programme start="20261128050000 +0000" stop="20261128070000 +0000" channel="turksatkablo-44">
+  <programme start="20261128060000 +0000" stop="20261128080000 +0000" channel="turksatkablo-44">
     <title lang="tr">Neşe Egemen İle Her Şeyi Konuşalım</title>
   </programme>
-  <programme start="20261128070000 +0000" stop="20261128071000 +0000" channel="turksatkablo-44">
+  <programme start="20261128080000 +0000" stop="20261128081000 +0000" channel="turksatkablo-44">
     <title lang="tr">Reklam</title>
   </programme>
-  <programme start="20261128071000 +0000" stop="20261128085000 +0000" channel="turksatkablo-44">
+  <programme start="20261128081000 +0000" stop="20261128095000 +0000" channel="turksatkablo-44">
     <title lang="tr">Sinema</title>
   </programme>
-  <programme start="20261128085000 +0000" stop="20261128090000 +0000" channel="turksatkablo-44">
+  <programme start="20261128095000 +0000" stop="20261128100000 +0000" channel="turksatkablo-44">
     <title lang="tr">Reklam</title>
   </programme>
-  <programme start="20261128090000 +0000" stop="20261128095500 +0000" channel="turksatkablo-44">
+  <programme start="20261128100000 +0000" stop="20261128105500 +0000" channel="turksatkablo-44">
     <title lang="tr">Keyifli Bahçeler</title>
   </programme>
-  <programme start="20261128095500 +0000" stop="20261128100000 +0000" channel="turksatkablo-44">
+  <programme start="20261128105500 +0000" stop="20261128110000 +0000" channel="turksatkablo-44">
     <title lang="tr">Reklam</title>
   </programme>
-  <programme start="20261128100000 +0000" stop="20261128104500 +0000" channel="turksatkablo-44">
+  <programme start="20261128110000 +0000" stop="20261128114500 +0000" channel="turksatkablo-44">
     <title lang="tr">Top 10</title>
   </programme>
-  <programme start="20261128104500 +0000" stop="20261128110000 +0000" channel="turksatkablo-44">
+  <programme start="20261128114500 +0000" stop="20261128120000 +0000" channel="turksatkablo-44">
     <title lang="tr">Reklam</title>
   </programme>
-  <programme start="20261128110000 +0000" stop="20261128112000 +0000" channel="turksatkablo-44">
+  <programme start="20261128120000 +0000" stop="20261128122000 +0000" channel="turksatkablo-44">
     <title lang="tr">Bahar Her Yerde</title>
   </programme>
-  <programme start="20261128112000 +0000" stop="20261128113000 +0000" channel="turksatkablo-44">
+  <programme start="20261128122000 +0000" stop="20261128123000 +0000" channel="turksatkablo-44">
     <title lang="tr">Reklam</title>
   </programme>
-  <programme start="20261128113000 +0000" stop="20261128123000 +0000" channel="turksatkablo-44">
+  <programme start="20261128123000 +0000" stop="20261128133000 +0000" channel="turksatkablo-44">
     <title lang="tr">Sağlıklı Konuşalım</title>
   </programme>
-  <programme start="20261128123000 +0000" stop="20261128124500 +0000" channel="turksatkablo-44">
-    <title lang="tr">Reklam</title>
-  </programme>
-  <programme start="20261128124500 +0000" stop="20261128132000 +0000" channel="turksatkablo-44">
-    <title lang="tr">Reklam</title>
-  </programme>
-  <programme start="20261128132000 +0000" stop="20261128142000 +0000" channel="turksatkablo-44">
+  <programme start="20261128133000 +0000" stop="20261128142000 +0000" channel="turksatkablo-44">
     <title lang="tr">Reklam</title>
   </programme>
   <programme start="20261128142000 +0000" stop="20261128153500 +0000" channel="turksatkablo-44">
@@ -15483,40 +15483,22 @@
   <programme start="20261128032500 +0000" stop="20261128035000 +0000" channel="turksatkablo-456">
     <title lang="tr">Prenses Sofia: Sihirli Arkadaşlar</title>
   </programme>
-  <programme start="20261128035000 +0000" stop="20261128041500 +0000" channel="turksatkablo-456">
+  <programme start="20261128035000 +0000" stop="20261128040000 +0000" channel="turksatkablo-456">
     <title lang="tr">Süper Kediler</title>
   </programme>
-  <programme start="20261128041500 +0000" stop="20261128042500 +0000" channel="turksatkablo-456">
-    <title lang="tr">Bluey</title>
-  </programme>
-  <programme start="20261128042500 +0000" stop="20261128043000 +0000" channel="turksatkablo-456">
-    <title lang="tr">Bluey</title>
-  </programme>
-  <programme start="20261128043000 +0000" stop="20261128044000 +0000" channel="turksatkablo-456">
-    <title lang="tr">Bluey</title>
-  </programme>
-  <programme start="20261128044000 +0000" stop="20261128044500 +0000" channel="turksatkablo-456">
-    <title lang="tr">Bluey</title>
-  </programme>
-  <programme start="20261128044500 +0000" stop="20261128045500 +0000" channel="turksatkablo-456">
-    <title lang="tr">Bluey</title>
-  </programme>
-  <programme start="20261128045500 +0000" stop="20261128050000 +0000" channel="turksatkablo-456">
-    <title lang="tr">Bluey</title>
-  </programme>
-  <programme start="20261128050000 +0000" stop="20261128051000 +0000" channel="turksatkablo-456">
-    <title lang="tr">Bluey</title>
-  </programme>
-  <programme start="20261128051000 +0000" stop="20261128053500 +0000" channel="turksatkablo-456">
+  <programme start="20261128040000 +0000" stop="20261128042500 +0000" channel="turksatkablo-456">
     <title lang="tr">Mickey'nin Kulüp Evi+</title>
   </programme>
-  <programme start="20261128053500 +0000" stop="20261128060000 +0000" channel="turksatkablo-456">
-    <title lang="tr">Marvel Spidey ve İnanılmaz Arkadaşları</title>
-  </programme>
-  <programme start="20261128060000 +0000" stop="20261128062500 +0000" channel="turksatkablo-456">
+  <programme start="20261128042500 +0000" stop="20261128045000 +0000" channel="turksatkablo-456">
     <title lang="tr">Prenses Sofia: Sihirli Arkadaşlar</title>
   </programme>
-  <programme start="20261128062500 +0000" stop="20261128065000 +0000" channel="turksatkablo-456">
+  <programme start="20261128045000 +0000" stop="20261128051500 +0000" channel="turksatkablo-456">
+    <title lang="tr">Süper Kediler</title>
+  </programme>
+  <programme start="20261128051500 +0000" stop="20261128061000 +0000" channel="turksatkablo-456">
+    <title lang="tr">Bluey</title>
+  </programme>
+  <programme start="20261128061000 +0000" stop="20261128065000 +0000" channel="turksatkablo-456">
     <title lang="tr">Mickey'nin Kulüp Evi+</title>
   </programme>
   <programme start="20261128065000 +0000" stop="20261128065500 +0000" channel="turksatkablo-456">
