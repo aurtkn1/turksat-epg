@@ -1017,11 +1017,8 @@
   <programme start="20261128224500 +0000" stop="20261129001000 +0000" channel="turksatkablo-22">
     <title lang="tr">Büyük Yolculuk</title>
   </programme>
-  <programme start="20261129001000 +0000" stop="20261129021500 +0000" channel="turksatkablo-22">
+  <programme start="20261129001000 +0000" stop="20261129025800 +0000" channel="turksatkablo-22">
     <title lang="tr">Teşkilat</title>
-  </programme>
-  <programme start="20261129021500 +0000" stop="20261129025800 +0000" channel="turksatkablo-22">
-    <title lang="tr">Hayallerinin Peşinde</title>
   </programme>
   <programme start="20261129025800 +0000" stop="20261129030000 +0000" channel="turksatkablo-22">
     <title lang="tr">İstiklal Marşı</title>
@@ -1029,10 +1026,10 @@
   <programme start="20261129030000 +0000" stop="20261129035500 +0000" channel="turksatkablo-22">
     <title lang="tr">Turgay Başyayla İle Lezzetli Tavsiye</title>
   </programme>
-  <programme start="20261129035500 +0000" stop="20261129055000 +0000" channel="turksatkablo-22">
+  <programme start="20261129035500 +0000" stop="20261129062000 +0000" channel="turksatkablo-22">
     <title lang="tr">Yedi Güzel Adam</title>
   </programme>
-  <programme start="20261129055000 +0000" stop="20261129084500 +0000" channel="turksatkablo-22">
+  <programme start="20261129062000 +0000" stop="20261129084500 +0000" channel="turksatkablo-22">
     <title lang="tr">Diriliş Ertuğrul</title>
   </programme>
   <programme start="20261129084500 +0000" stop="20261129100000 +0000" channel="turksatkablo-22">
@@ -20400,11 +20397,8 @@
   <programme start="20261128224500 +0000" stop="20261129001000 +0000" channel="turksatkablo-900">
     <title lang="tr">Büyük Yolculuk</title>
   </programme>
-  <programme start="20261129001000 +0000" stop="20261129021500 +0000" channel="turksatkablo-900">
+  <programme start="20261129001000 +0000" stop="20261129025800 +0000" channel="turksatkablo-900">
     <title lang="tr">Teşkilat</title>
-  </programme>
-  <programme start="20261129021500 +0000" stop="20261129025800 +0000" channel="turksatkablo-900">
-    <title lang="tr">Hayallerinin Peşinde</title>
   </programme>
   <programme start="20261129025800 +0000" stop="20261129030000 +0000" channel="turksatkablo-900">
     <title lang="tr">İstiklal Marşı</title>
@@ -20412,10 +20406,10 @@
   <programme start="20261129030000 +0000" stop="20261129035500 +0000" channel="turksatkablo-900">
     <title lang="tr">Turgay Başyayla İle Lezzetli Tavsiye</title>
   </programme>
-  <programme start="20261129035500 +0000" stop="20261129055000 +0000" channel="turksatkablo-900">
+  <programme start="20261129035500 +0000" stop="20261129062000 +0000" channel="turksatkablo-900">
     <title lang="tr">Yedi Güzel Adam</title>
   </programme>
-  <programme start="20261129055000 +0000" stop="20261129084500 +0000" channel="turksatkablo-900">
+  <programme start="20261129062000 +0000" stop="20261129084500 +0000" channel="turksatkablo-900">
     <title lang="tr">Diriliş Ertuğrul</title>
   </programme>
   <programme start="20261129084500 +0000" stop="20261129100000 +0000" channel="turksatkablo-900">
@@ -22695,14 +22689,8 @@
   <programme start="20261129220500 +0000" stop="20261130003000 +0000" channel="turksatkablo-22">
     <title lang="tr">Mehmed: Fetihler Sultanı</title>
   </programme>
-  <programme start="20261130003000 +0000" stop="20261130024300 +0000" channel="turksatkablo-22">
+  <programme start="20261130003000 +0000" stop="20261130033000 +0000" channel="turksatkablo-22">
     <title lang="tr">Gönül Dağı</title>
-  </programme>
-  <programme start="20261130024300 +0000" stop="20261130024500 +0000" channel="turksatkablo-22">
-    <title lang="tr">İstiklal Marşı</title>
-  </programme>
-  <programme start="20261130024500 +0000" stop="20261130033000 +0000" channel="turksatkablo-22">
-    <title lang="tr">Hayallerinin Peşinde</title>
   </programme>
   <programme start="20261130033000 +0000" stop="20261130043000 +0000" channel="turksatkablo-22">
     <title lang="tr">Turgay Başyayla İle Lezzetli Tavsiye</title>
@@ -33024,44 +33012,53 @@
   <programme start="20261130033000 +0000" stop="20261130040000 +0000" channel="turksatkablo-222">
     <title lang="tr">UEFA Şampiyonlar Ligi Özetler</title>
   </programme>
-  <programme start="20261130040000 +0000" stop="20261130055500 +0000" channel="turksatkablo-222">
+  <programme start="20261130040000 +0000" stop="20261130050000 +0000" channel="turksatkablo-222">
+    <title lang="tr">Futbol: UEFA Avrupa Ligi</title>
+  </programme>
+  <programme start="20261130050000 +0000" stop="20261130070000 +0000" channel="turksatkablo-222">
     <title lang="tr">İlk Baskı</title>
   </programme>
-  <programme start="20261130055500 +0000" stop="20261130060000 +0000" channel="turksatkablo-222">
-    <title lang="tr">Spor Takvimi</title>
-  </programme>
-  <programme start="20261130060000 +0000" stop="20261130070000 +0000" channel="turksatkablo-222">
+  <programme start="20261130070000 +0000" stop="20261130071500 +0000" channel="turksatkablo-222">
     <title lang="tr">İşitme Engelliler Spor Bülteni</title>
   </programme>
-  <programme start="20261130070000 +0000" stop="20261130080000 +0000" channel="turksatkablo-222">
+  <programme start="20261130071500 +0000" stop="20261130073000 +0000" channel="turksatkablo-222">
+    <title lang="tr">UEFA Şampiyonlar Ligi Goller</title>
+  </programme>
+  <programme start="20261130073000 +0000" stop="20261130080000 +0000" channel="turksatkablo-222">
     <title lang="tr">Spor Bülteni</title>
   </programme>
-  <programme start="20261130080000 +0000" stop="20261130100000 +0000" channel="turksatkablo-222">
+  <programme start="20261130080000 +0000" stop="20261130091500 +0000" channel="turksatkablo-222">
     <title lang="tr">Spor Manşet</title>
   </programme>
-  <programme start="20261130100000 +0000" stop="20261130110000 +0000" channel="turksatkablo-222">
-    <title lang="tr">Muhabir Saati</title>
+  <programme start="20261130091500 +0000" stop="20261130093000 +0000" channel="turksatkablo-222">
+    <title lang="tr">UEFA Şampiyonlar Ligi Goller</title>
   </programme>
-  <programme start="20261130110000 +0000" stop="20261130130000 +0000" channel="turksatkablo-222">
+  <programme start="20261130093000 +0000" stop="20261130103000 +0000" channel="turksatkablo-222">
+    <title lang="tr">Spor Merkezi</title>
+  </programme>
+  <programme start="20261130103000 +0000" stop="20261130123000 +0000" channel="turksatkablo-222">
     <title lang="tr">Spor Stüdyosu</title>
   </programme>
-  <programme start="20261130130000 +0000" stop="20261130143000 +0000" channel="turksatkablo-222">
+  <programme start="20261130123000 +0000" stop="20261130140000 +0000" channel="turksatkablo-222">
     <title lang="tr">Gündem Futbol</title>
   </programme>
-  <programme start="20261130143000 +0000" stop="20261130145000 +0000" channel="turksatkablo-222">
+  <programme start="20261130140000 +0000" stop="20261130143000 +0000" channel="turksatkablo-222">
     <title lang="tr">Dünyadan Spor</title>
   </programme>
-  <programme start="20261130145000 +0000" stop="20261130150000 +0000" channel="turksatkablo-222">
-    <title lang="tr">Bizim Ligler</title>
+  <programme start="20261130143000 +0000" stop="20261130153000 +0000" channel="turksatkablo-222">
+    <title lang="tr">Ezgi Sütçü İle Ana Haber</title>
   </programme>
-  <programme start="20261130150000 +0000" stop="20261130190000 +0000" channel="turksatkablo-222">
-    <title lang="tr">Aktüel Futbol</title>
+  <programme start="20261130153000 +0000" stop="20261130160000 +0000" channel="turksatkablo-222">
+    <title lang="tr">Spor Bülteni</title>
   </programme>
-  <programme start="20261130190000 +0000" stop="20261130203000 +0000" channel="turksatkablo-222">
+  <programme start="20261130160000 +0000" stop="20261130180000 +0000" channel="turksatkablo-222">
+    <title lang="tr">Dakika Skor</title>
+  </programme>
+  <programme start="20261130180000 +0000" stop="20261130200000 +0000" channel="turksatkablo-222">
+    <title lang="tr">Dakika Skor</title>
+  </programme>
+  <programme start="20261130200000 +0000" stop="20261130220000 +0000" channel="turksatkablo-222">
     <title lang="tr">Stadyum</title>
-  </programme>
-  <programme start="20261130203000 +0000" stop="20261130220000 +0000" channel="turksatkablo-222">
-    <title lang="tr">Teknik Analiz</title>
   </programme>
   <programme start="20261129210000 +0000" stop="20261129230000 +0000" channel="turksatkablo-223">
     <title lang="tr">Skor</title>
@@ -33210,38 +33207,59 @@
   <programme start="20261130020000 +0000" stop="20261130030000 +0000" channel="turksatkablo-226">
     <title lang="tr">Kayakla Atlama: Dünya Kupası</title>
   </programme>
-  <programme start="20261130030000 +0000" stop="20261130043000 +0000" channel="turksatkablo-226">
+  <programme start="20261130030000 +0000" stop="20261130053000 +0000" channel="turksatkablo-226">
     <title lang="tr">Snooker: Birleşik Krallık Şampiyonası</title>
-  </programme>
-  <programme start="20261130043000 +0000" stop="20261130053000 +0000" channel="turksatkablo-226">
-    <title lang="tr">Dağ Bisikleti Dünya Kupası</title>
   </programme>
   <programme start="20261130053000 +0000" stop="20261130063000 +0000" channel="turksatkablo-226">
     <title lang="tr">Dağ Bisikleti Dünya Kupası</title>
   </programme>
-  <programme start="20261130063000 +0000" stop="20261130090000 +0000" channel="turksatkablo-226">
-    <title lang="tr">Snooker: Londra Açık</title>
+  <programme start="20261130063000 +0000" stop="20261130073000 +0000" channel="turksatkablo-226">
+    <title lang="tr">Biatlon Dünya Kupası: Kontiolahti</title>
   </programme>
-  <programme start="20261130090000 +0000" stop="20261130120000 +0000" channel="turksatkablo-226">
-    <title lang="tr">Dayanıklılık Araba Yarışı: Le Mans 24 Saat Yarışları</title>
+  <programme start="20261130073000 +0000" stop="20261130100000 +0000" channel="turksatkablo-226">
+    <title lang="tr">Snooker: Birleşik Krallık Şampiyonası</title>
+  </programme>
+  <programme start="20261130100000 +0000" stop="20261130103000 +0000" channel="turksatkablo-226">
+    <title lang="tr">Kayaklı Koşu: Dünya Kupası</title>
+  </programme>
+  <programme start="20261130103000 +0000" stop="20261130111500 +0000" channel="turksatkablo-226">
+    <title lang="tr">Kayaklı Koşu: Dünya Kupası</title>
+  </programme>
+  <programme start="20261130111500 +0000" stop="20261130120000 +0000" channel="turksatkablo-226">
+    <title lang="tr">Kayaklı Koşu: Dünya Kupası</title>
   </programme>
   <programme start="20261130120000 +0000" stop="20261130130000 +0000" channel="turksatkablo-226">
     <title lang="tr">Dağ Bisikleti Dünya Kupası</title>
   </programme>
   <programme start="20261130130000 +0000" stop="20261130140000 +0000" channel="turksatkablo-226">
-    <title lang="tr">Bisiklet: Turu Auvergne-Rhône-Alpes</title>
+    <title lang="tr">Biatlon Dünya Kupası: Kontiolahti</title>
   </programme>
   <programme start="20261130140000 +0000" stop="20261130150000 +0000" channel="turksatkablo-226">
-    <title lang="tr">Bisiklet: Turu Auvergne-Rhône-Alpes</title>
+    <title lang="tr">Kayakla Atlama: Dünya Kupası</title>
   </programme>
   <programme start="20261130150000 +0000" stop="20261130160000 +0000" channel="turksatkablo-226">
-    <title lang="tr">Bisiklet: Copenhagen Sprint</title>
+    <title lang="tr">Kayakla Atlama: Dünya Kupası</title>
   </programme>
-  <programme start="20261130160000 +0000" stop="20261130190000 +0000" channel="turksatkablo-226">
-    <title lang="tr">Dayanıklılık Araba Yarışı: Le Mans 24 Saat Yarışları</title>
+  <programme start="20261130160000 +0000" stop="20261130170000 +0000" channel="turksatkablo-226">
+    <title lang="tr">Alp Disiplini: Dünya Kupası</title>
   </programme>
-  <programme start="20261130190000 +0000" stop="20261130210000 +0000" channel="turksatkablo-226">
-    <title lang="tr">Binicilik: Global Şampiyonlar Turu</title>
+  <programme start="20261130170000 +0000" stop="20261130180000 +0000" channel="turksatkablo-226">
+    <title lang="tr">Alp Disiplini: Dünya Kupası</title>
+  </programme>
+  <programme start="20261130180000 +0000" stop="20261130183000 +0000" channel="turksatkablo-226">
+    <title lang="tr">Kayaklı Koşu: Dünya Kupası</title>
+  </programme>
+  <programme start="20261130183000 +0000" stop="20261130190000 +0000" channel="turksatkablo-226">
+    <title lang="tr">Kayaklı Koşu: Dünya Kupası</title>
+  </programme>
+  <programme start="20261130190000 +0000" stop="20261130193000 +0000" channel="turksatkablo-226">
+    <title lang="tr">Kayaklı Koşu: Dünya Kupası</title>
+  </programme>
+  <programme start="20261130193000 +0000" stop="20261130201500 +0000" channel="turksatkablo-226">
+    <title lang="tr">Biatlon Dünya Kupası: Kontiolahti</title>
+  </programme>
+  <programme start="20261130201500 +0000" stop="20261130210000 +0000" channel="turksatkablo-226">
+    <title lang="tr">Biatlon Dünya Kupası: Kontiolahti</title>
   </programme>
   <programme start="20261129210000 +0000" stop="20261129215500 +0000" channel="turksatkablo-227">
     <title lang="tr">Çevre Kontrolü</title>
@@ -42138,14 +42156,8 @@
   <programme start="20261129220500 +0000" stop="20261130003000 +0000" channel="turksatkablo-900">
     <title lang="tr">Mehmed: Fetihler Sultanı</title>
   </programme>
-  <programme start="20261130003000 +0000" stop="20261130024300 +0000" channel="turksatkablo-900">
+  <programme start="20261130003000 +0000" stop="20261130033000 +0000" channel="turksatkablo-900">
     <title lang="tr">Gönül Dağı</title>
-  </programme>
-  <programme start="20261130024300 +0000" stop="20261130024500 +0000" channel="turksatkablo-900">
-    <title lang="tr">İstiklal Marşı</title>
-  </programme>
-  <programme start="20261130024500 +0000" stop="20261130033000 +0000" channel="turksatkablo-900">
-    <title lang="tr">Hayallerinin Peşinde</title>
   </programme>
   <programme start="20261130033000 +0000" stop="20261130043000 +0000" channel="turksatkablo-900">
     <title lang="tr">Turgay Başyayla İle Lezzetli Tavsiye</title>
@@ -42447,44 +42459,53 @@
   <programme start="20261130033000 +0000" stop="20261130040000 +0000" channel="turksatkablo-911">
     <title lang="tr">UEFA Şampiyonlar Ligi Özetler</title>
   </programme>
-  <programme start="20261130040000 +0000" stop="20261130055500 +0000" channel="turksatkablo-911">
+  <programme start="20261130040000 +0000" stop="20261130050000 +0000" channel="turksatkablo-911">
+    <title lang="tr">Futbol: UEFA Avrupa Ligi</title>
+  </programme>
+  <programme start="20261130050000 +0000" stop="20261130070000 +0000" channel="turksatkablo-911">
     <title lang="tr">İlk Baskı</title>
   </programme>
-  <programme start="20261130055500 +0000" stop="20261130060000 +0000" channel="turksatkablo-911">
-    <title lang="tr">Spor Takvimi</title>
-  </programme>
-  <programme start="20261130060000 +0000" stop="20261130070000 +0000" channel="turksatkablo-911">
+  <programme start="20261130070000 +0000" stop="20261130071500 +0000" channel="turksatkablo-911">
     <title lang="tr">İşitme Engelliler Spor Bülteni</title>
   </programme>
-  <programme start="20261130070000 +0000" stop="20261130080000 +0000" channel="turksatkablo-911">
+  <programme start="20261130071500 +0000" stop="20261130073000 +0000" channel="turksatkablo-911">
+    <title lang="tr">UEFA Şampiyonlar Ligi Goller</title>
+  </programme>
+  <programme start="20261130073000 +0000" stop="20261130080000 +0000" channel="turksatkablo-911">
     <title lang="tr">Spor Bülteni</title>
   </programme>
-  <programme start="20261130080000 +0000" stop="20261130100000 +0000" channel="turksatkablo-911">
+  <programme start="20261130080000 +0000" stop="20261130091500 +0000" channel="turksatkablo-911">
     <title lang="tr">Spor Manşet</title>
   </programme>
-  <programme start="20261130100000 +0000" stop="20261130110000 +0000" channel="turksatkablo-911">
-    <title lang="tr">Muhabir Saati</title>
+  <programme start="20261130091500 +0000" stop="20261130093000 +0000" channel="turksatkablo-911">
+    <title lang="tr">UEFA Şampiyonlar Ligi Goller</title>
   </programme>
-  <programme start="20261130110000 +0000" stop="20261130130000 +0000" channel="turksatkablo-911">
+  <programme start="20261130093000 +0000" stop="20261130103000 +0000" channel="turksatkablo-911">
+    <title lang="tr">Spor Merkezi</title>
+  </programme>
+  <programme start="20261130103000 +0000" stop="20261130123000 +0000" channel="turksatkablo-911">
     <title lang="tr">Spor Stüdyosu</title>
   </programme>
-  <programme start="20261130130000 +0000" stop="20261130143000 +0000" channel="turksatkablo-911">
+  <programme start="20261130123000 +0000" stop="20261130140000 +0000" channel="turksatkablo-911">
     <title lang="tr">Gündem Futbol</title>
   </programme>
-  <programme start="20261130143000 +0000" stop="20261130145000 +0000" channel="turksatkablo-911">
+  <programme start="20261130140000 +0000" stop="20261130143000 +0000" channel="turksatkablo-911">
     <title lang="tr">Dünyadan Spor</title>
   </programme>
-  <programme start="20261130145000 +0000" stop="20261130150000 +0000" channel="turksatkablo-911">
-    <title lang="tr">Bizim Ligler</title>
+  <programme start="20261130143000 +0000" stop="20261130153000 +0000" channel="turksatkablo-911">
+    <title lang="tr">Ezgi Sütçü İle Ana Haber</title>
   </programme>
-  <programme start="20261130150000 +0000" stop="20261130190000 +0000" channel="turksatkablo-911">
-    <title lang="tr">Aktüel Futbol</title>
+  <programme start="20261130153000 +0000" stop="20261130160000 +0000" channel="turksatkablo-911">
+    <title lang="tr">Spor Bülteni</title>
   </programme>
-  <programme start="20261130190000 +0000" stop="20261130203000 +0000" channel="turksatkablo-911">
+  <programme start="20261130160000 +0000" stop="20261130180000 +0000" channel="turksatkablo-911">
+    <title lang="tr">Dakika Skor</title>
+  </programme>
+  <programme start="20261130180000 +0000" stop="20261130200000 +0000" channel="turksatkablo-911">
+    <title lang="tr">Dakika Skor</title>
+  </programme>
+  <programme start="20261130200000 +0000" stop="20261130220000 +0000" channel="turksatkablo-911">
     <title lang="tr">Stadyum</title>
-  </programme>
-  <programme start="20261130203000 +0000" stop="20261130220000 +0000" channel="turksatkablo-911">
-    <title lang="tr">Teknik Analiz</title>
   </programme>
   <programme start="20261129210000 +0000" stop="20261129230000 +0000" channel="turksatkablo-912">
     <title lang="tr">-</title>
@@ -54804,11 +54825,17 @@
   <programme start="20261130210000 +0000" stop="20261130220000 +0000" channel="turksatkablo-222">
     <title lang="tr">-</title>
   </programme>
-  <programme start="20261130220000 +0000" stop="20261201023000 +0000" channel="turksatkablo-222">
-    <title lang="tr">Spor Artı</title>
+  <programme start="20261130220000 +0000" stop="20261130230000 +0000" channel="turksatkablo-222">
+    <title lang="tr">Teknik Analiz</title>
   </programme>
-  <programme start="20261201023000 +0000" stop="20261201040000 +0000" channel="turksatkablo-222">
+  <programme start="20261130230000 +0000" stop="20261201010000 +0000" channel="turksatkablo-222">
+    <title lang="tr">UEFA Şampiyonlar Ligi Özetler</title>
+  </programme>
+  <programme start="20261201010000 +0000" stop="20261201030000 +0000" channel="turksatkablo-222">
     <title lang="tr">Stadyum</title>
+  </programme>
+  <programme start="20261201030000 +0000" stop="20261201040000 +0000" channel="turksatkablo-222">
+    <title lang="tr">Teknik Analiz</title>
   </programme>
   <programme start="20261201040000 +0000" stop="20261201055500 +0000" channel="turksatkablo-222">
     <title lang="tr">İlk Baskı</title>
@@ -55041,20 +55068,23 @@
   <programme start="20261201190000 +0000" stop="20261201223000 +0000" channel="turksatkablo-225">
     <title lang="tr">Snooker: Birleşik Krallık Şampiyonası</title>
   </programme>
-  <programme start="20261130210000 +0000" stop="20261130230000 +0000" channel="turksatkablo-226">
-    <title lang="tr">Tırmanış Dünya Serisi</title>
+  <programme start="20261130210000 +0000" stop="20261130220000 +0000" channel="turksatkablo-226">
+    <title lang="tr">Kayakla Atlama: Dünya Kupası</title>
+  </programme>
+  <programme start="20261130220000 +0000" stop="20261130230000 +0000" channel="turksatkablo-226">
+    <title lang="tr">Kayakla Atlama: Dünya Kupası</title>
   </programme>
   <programme start="20261130230000 +0000" stop="20261201010000 +0000" channel="turksatkablo-226">
-    <title lang="tr">Bilardo: Almanya Masters</title>
+    <title lang="tr">Spor Otomobil: Wec 6 Saat Spa-Francorchamps Yarışı</title>
   </programme>
-  <programme start="20261201010000 +0000" stop="20261201014500 +0000" channel="turksatkablo-226">
+  <programme start="20261201010000 +0000" stop="20261201020000 +0000" channel="turksatkablo-226">
     <title lang="tr">Dağ Bisikleti Dünya Kupası</title>
   </programme>
-  <programme start="20261201014500 +0000" stop="20261201023000 +0000" channel="turksatkablo-226">
-    <title lang="tr">Dağ Bisikleti Dünya Kupası</title>
+  <programme start="20261201020000 +0000" stop="20261201030000 +0000" channel="turksatkablo-226">
+    <title lang="tr">Biatlon Dünya Kupası: Kontiolahti</title>
   </programme>
-  <programme start="20261201023000 +0000" stop="20261201043000 +0000" channel="turksatkablo-226">
-    <title lang="tr">Bilardo: Almanya Masters</title>
+  <programme start="20261201030000 +0000" stop="20261201043000 +0000" channel="turksatkablo-226">
+    <title lang="tr">Snooker: Birleşik Krallık Şampiyonası</title>
   </programme>
   <programme start="20261201043000 +0000" stop="20261201053000 +0000" channel="turksatkablo-226">
     <title lang="tr">Dağ Bisikleti Dünya Kupası</title>
@@ -64218,11 +64248,17 @@
   <programme start="20261130210000 +0000" stop="20261130220000 +0000" channel="turksatkablo-911">
     <title lang="tr">-</title>
   </programme>
-  <programme start="20261130220000 +0000" stop="20261201023000 +0000" channel="turksatkablo-911">
-    <title lang="tr">Spor Artı</title>
+  <programme start="20261130220000 +0000" stop="20261130230000 +0000" channel="turksatkablo-911">
+    <title lang="tr">Teknik Analiz</title>
   </programme>
-  <programme start="20261201023000 +0000" stop="20261201040000 +0000" channel="turksatkablo-911">
+  <programme start="20261130230000 +0000" stop="20261201010000 +0000" channel="turksatkablo-911">
+    <title lang="tr">UEFA Şampiyonlar Ligi Özetler</title>
+  </programme>
+  <programme start="20261201010000 +0000" stop="20261201030000 +0000" channel="turksatkablo-911">
     <title lang="tr">Stadyum</title>
+  </programme>
+  <programme start="20261201030000 +0000" stop="20261201040000 +0000" channel="turksatkablo-911">
+    <title lang="tr">Teknik Analiz</title>
   </programme>
   <programme start="20261201040000 +0000" stop="20261201055500 +0000" channel="turksatkablo-911">
     <title lang="tr">İlk Baskı</title>
