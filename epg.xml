@@ -4350,8 +4350,26 @@
   <programme start="20261219034000 +0000" stop="20261219035500 +0000" channel="turksatkablo-54">
     <title lang="tr">Farklı Kafalar</title>
   </programme>
-  <programme start="20261219035500 +0000" stop="20261219050000 +0000" channel="turksatkablo-54">
+  <programme start="20261219035500 +0000" stop="20261219040000 +0000" channel="turksatkablo-54">
     <title lang="tr">Doğada 1 Dakika</title>
+  </programme>
+  <programme start="20261219040000 +0000" stop="20261219040300 +0000" channel="turksatkablo-54">
+    <title lang="tr">Gençliğimin Merkezi</title>
+  </programme>
+  <programme start="20261219040300 +0000" stop="20261219042000 +0000" channel="turksatkablo-54">
+    <title lang="tr">İstiklal Marşı</title>
+  </programme>
+  <programme start="20261219042000 +0000" stop="20261219042500 +0000" channel="turksatkablo-54">
+    <title lang="tr">Handico</title>
+  </programme>
+  <programme start="20261219042500 +0000" stop="20261219043000 +0000" channel="turksatkablo-54">
+    <title lang="tr">Dijital Dünya Citizen Code</title>
+  </programme>
+  <programme start="20261219043000 +0000" stop="20261219044500 +0000" channel="turksatkablo-54">
+    <title lang="tr">Hayaller Oteli</title>
+  </programme>
+  <programme start="20261219044500 +0000" stop="20261219050000 +0000" channel="turksatkablo-54">
+    <title lang="tr">Bilim Avcıları</title>
   </programme>
   <programme start="20261219050000 +0000" stop="20261219051500 +0000" channel="turksatkablo-54">
     <title lang="tr">Kahraman Anadolu</title>
@@ -4509,11 +4527,11 @@
   <programme start="20261219182000 +0000" stop="20261219183000 +0000" channel="turksatkablo-54">
     <title lang="tr">Resmin Süper Kısa Hikayesi</title>
   </programme>
-  <programme start="20261219183000 +0000" stop="20261219200500 +0000" channel="turksatkablo-54">
-    <title lang="tr">Mirai</title>
+  <programme start="20261219183000 +0000" stop="20261219201500 +0000" channel="turksatkablo-54">
+    <title lang="tr">Whiplash</title>
   </programme>
-  <programme start="20261219200500 +0000" stop="20261219202000 +0000" channel="turksatkablo-54">
-    <title lang="tr">İtinayla Yenilenir</title>
+  <programme start="20261219201500 +0000" stop="20261219202000 +0000" channel="turksatkablo-54">
+    <title lang="tr">Hikayesi Var</title>
   </programme>
   <programme start="20261219202000 +0000" stop="20261219204000 +0000" channel="turksatkablo-54">
     <title lang="tr">Gökyüzü Maceraları</title>
@@ -12657,62 +12675,68 @@
   <programme start="20261219031500 +0000" stop="20261219044500 +0000" channel="turksatkablo-246">
     <title lang="tr">Basketbol: EuroLeague Kadınlar</title>
   </programme>
-  <programme start="20261219044500 +0000" stop="20261219063000 +0000" channel="turksatkablo-246">
+  <programme start="20261219044500 +0000" stop="20261219053000 +0000" channel="turksatkablo-246">
     <title lang="tr">45 Fenerium Saati</title>
   </programme>
-  <programme start="20261219063000 +0000" stop="20261219064000 +0000" channel="turksatkablo-246">
-    <title lang="tr">Tarihte Bugün</title>
+  <programme start="20261219053000 +0000" stop="20261219060000 +0000" channel="turksatkablo-246">
+    <title lang="tr">FBÇGK Robotik Takımı</title>
   </programme>
-  <programme start="20261219064000 +0000" stop="20261219070000 +0000" channel="turksatkablo-246">
-    <title lang="tr">Kanaryalar Soruyor</title>
-  </programme>
-  <programme start="20261219070000 +0000" stop="20261219073000 +0000" channel="turksatkablo-246">
-    <title lang="tr">Kafa Kafaya</title>
+  <programme start="20261219060000 +0000" stop="20261219073000 +0000" channel="turksatkablo-246">
+    <title lang="tr">Basketbol: Euroleague</title>
   </programme>
   <programme start="20261219073000 +0000" stop="20261219090000 +0000" channel="turksatkablo-246">
     <title lang="tr">SACA Kampüs</title>
   </programme>
-  <programme start="20261219090000 +0000" stop="20261219100000 +0000" channel="turksatkablo-246">
-    <title lang="tr">Fenerin Maçı Var</title>
-  </programme>
-  <programme start="20261219100000 +0000" stop="20261219104500 +0000" channel="turksatkablo-246">
-    <title lang="tr">Futbol: TFF U 16 Ligi</title>
-  </programme>
-  <programme start="20261219104500 +0000" stop="20261219110000 +0000" channel="turksatkablo-246">
-    <title lang="tr">Söz Taraftarda</title>
-  </programme>
-  <programme start="20261219110000 +0000" stop="20261219115500 +0000" channel="turksatkablo-246">
-    <title lang="tr">Futbol: TFF U 16 Ligi</title>
-  </programme>
-  <programme start="20261219115500 +0000" stop="20261219120000 +0000" channel="turksatkablo-246">
+  <programme start="20261219090000 +0000" stop="20261219091500 +0000" channel="turksatkablo-246">
     <title lang="tr">Haber</title>
   </programme>
-  <programme start="20261219120000 +0000" stop="20261219124500 +0000" channel="turksatkablo-246">
-    <title lang="tr">Futbol: U17 Ligi</title>
+  <programme start="20261219091500 +0000" stop="20261219094500 +0000" channel="turksatkablo-246">
+    <title lang="tr">Spor Okulları</title>
   </programme>
-  <programme start="20261219124500 +0000" stop="20261219130000 +0000" channel="turksatkablo-246">
-    <title lang="tr">Analiz Fenerbahçe</title>
-  </programme>
-  <programme start="20261219130000 +0000" stop="20261219140000 +0000" channel="turksatkablo-246">
-    <title lang="tr">Futbol: U17 Ligi</title>
-  </programme>
-  <programme start="20261219140000 +0000" stop="20261219143000 +0000" channel="turksatkablo-246">
-    <title lang="tr">Kafa Kafaya</title>
-  </programme>
-  <programme start="20261219143000 +0000" stop="20261219160000 +0000" channel="turksatkablo-246">
+  <programme start="20261219094500 +0000" stop="20261219100000 +0000" channel="turksatkablo-246">
     <title lang="tr">Maç Başlıyor</title>
   </programme>
-  <programme start="20261219160000 +0000" stop="20261219180000 +0000" channel="turksatkablo-246">
-    <title lang="tr">Maç Önü</title>
+  <programme start="20261219100000 +0000" stop="20261219120000 +0000" channel="turksatkablo-246">
+    <title lang="tr">Kadın Futbol Süper Ligi</title>
   </programme>
-  <programme start="20261219180000 +0000" stop="20261219193000 +0000" channel="turksatkablo-246">
-    <title lang="tr">Maçın Ardından</title>
+  <programme start="20261219120000 +0000" stop="20261219124500 +0000" channel="turksatkablo-246">
+    <title lang="tr">Euroleague Yolculuğu</title>
   </programme>
-  <programme start="20261219193000 +0000" stop="20261219200000 +0000" channel="turksatkablo-246">
+  <programme start="20261219124500 +0000" stop="20261219130000 +0000" channel="turksatkablo-246">
+    <title lang="tr">45 Fenerium Saati</title>
+  </programme>
+  <programme start="20261219130000 +0000" stop="20261219131500 +0000" channel="turksatkablo-246">
+    <title lang="tr">Haber</title>
+  </programme>
+  <programme start="20261219131500 +0000" stop="20261219133000 +0000" channel="turksatkablo-246">
+    <title lang="tr">Tarihte Bugün</title>
+  </programme>
+  <programme start="20261219133000 +0000" stop="20261219140000 +0000" channel="turksatkablo-246">
+    <title lang="tr">Fenerbahçe Youtube</title>
+  </programme>
+  <programme start="20261219140000 +0000" stop="20261219153000 +0000" channel="turksatkablo-246">
+    <title lang="tr">Basketbol: EuroLeague Kadınlar</title>
+  </programme>
+  <programme start="20261219153000 +0000" stop="20261219154500 +0000" channel="turksatkablo-246">
+    <title lang="tr">45 Fenerium Saati</title>
+  </programme>
+  <programme start="20261219154500 +0000" stop="20261219160000 +0000" channel="turksatkablo-246">
+    <title lang="tr">Maç Başlıyor</title>
+  </programme>
+  <programme start="20261219160000 +0000" stop="20261219173000 +0000" channel="turksatkablo-246">
+    <title lang="tr">Voleybol: Efeler Ligi</title>
+  </programme>
+  <programme start="20261219173000 +0000" stop="20261219190000 +0000" channel="turksatkablo-246">
+    <title lang="tr">Basketbol: Euroleague</title>
+  </programme>
+  <programme start="20261219190000 +0000" stop="20261219201500 +0000" channel="turksatkablo-246">
+    <title lang="tr">Euroleague Yolculuğu</title>
+  </programme>
+  <programme start="20261219201500 +0000" stop="20261219204500 +0000" channel="turksatkablo-246">
+    <title lang="tr">Spor Okulları</title>
+  </programme>
+  <programme start="20261219204500 +0000" stop="20261219210000 +0000" channel="turksatkablo-246">
     <title lang="tr">Gece Haberi</title>
-  </programme>
-  <programme start="20261219200000 +0000" stop="20261219213000 +0000" channel="turksatkablo-246">
-    <title lang="tr">Maçın Ardından</title>
   </programme>
   <programme start="20261218210000 +0000" stop="20261218211000 +0000" channel="turksatkablo-333">
     <title lang="tr">Castle</title>
@@ -16095,50 +16119,8 @@
   <programme start="20261218234000 +0000" stop="20261218235000 +0000" channel="turksatkablo-457">
     <title lang="tr">Ben 10</title>
   </programme>
-  <programme start="20261218235000 +0000" stop="20261219000500 +0000" channel="turksatkablo-457">
+  <programme start="20261218235000 +0000" stop="20261219030000 +0000" channel="turksatkablo-457">
     <title lang="tr">Ben 10</title>
-  </programme>
-  <programme start="20261219000500 +0000" stop="20261219001500 +0000" channel="turksatkablo-457">
-    <title lang="tr">Kral Şakir</title>
-  </programme>
-  <programme start="20261219001500 +0000" stop="20261219003000 +0000" channel="turksatkablo-457">
-    <title lang="tr">Kral Şakir</title>
-  </programme>
-  <programme start="20261219003000 +0000" stop="20261219004000 +0000" channel="turksatkablo-457">
-    <title lang="tr">Kral Şakir</title>
-  </programme>
-  <programme start="20261219004000 +0000" stop="20261219005500 +0000" channel="turksatkablo-457">
-    <title lang="tr">Kral Şakir</title>
-  </programme>
-  <programme start="20261219005500 +0000" stop="20261219010500 +0000" channel="turksatkablo-457">
-    <title lang="tr">Kral Şakir</title>
-  </programme>
-  <programme start="20261219010500 +0000" stop="20261219012000 +0000" channel="turksatkablo-457">
-    <title lang="tr">Kral Şakir</title>
-  </programme>
-  <programme start="20261219012000 +0000" stop="20261219013000 +0000" channel="turksatkablo-457">
-    <title lang="tr">Kral Şakir</title>
-  </programme>
-  <programme start="20261219013000 +0000" stop="20261219014500 +0000" channel="turksatkablo-457">
-    <title lang="tr">Kral Şakir</title>
-  </programme>
-  <programme start="20261219014500 +0000" stop="20261219015500 +0000" channel="turksatkablo-457">
-    <title lang="tr">Kral Şakir</title>
-  </programme>
-  <programme start="20261219015500 +0000" stop="20261219021000 +0000" channel="turksatkablo-457">
-    <title lang="tr">Kral Şakir</title>
-  </programme>
-  <programme start="20261219021000 +0000" stop="20261219022000 +0000" channel="turksatkablo-457">
-    <title lang="tr">Kral Şakir</title>
-  </programme>
-  <programme start="20261219022000 +0000" stop="20261219023500 +0000" channel="turksatkablo-457">
-    <title lang="tr">Kral Şakir</title>
-  </programme>
-  <programme start="20261219023500 +0000" stop="20261219024500 +0000" channel="turksatkablo-457">
-    <title lang="tr">Kral Şakir</title>
-  </programme>
-  <programme start="20261219024500 +0000" stop="20261219030000 +0000" channel="turksatkablo-457">
-    <title lang="tr">Kral Şakir</title>
   </programme>
   <programme start="20261219030000 +0000" stop="20261219030500 +0000" channel="turksatkablo-457">
     <title lang="tr">Tom ve Jerry Şov</title>
@@ -24402,14 +24384,14 @@
   <programme start="20261220192000 +0000" stop="20261220195700 +0000" channel="turksatkablo-40">
     <title lang="tr">Faraway Village</title>
   </programme>
-  <programme start="20261220195700 +0000" stop="20261220203300 +0000" channel="turksatkablo-40">
+  <programme start="20261220195700 +0000" stop="20261220204800 +0000" channel="turksatkablo-40">
     <title lang="tr">Faraway Village</title>
   </programme>
-  <programme start="20261220203300 +0000" stop="20261220204800 +0000" channel="turksatkablo-40">
+  <programme start="20261220204800 +0000" stop="20261220205300 +0000" channel="turksatkablo-40">
     <title lang="tr">Wilderness Cooking</title>
   </programme>
-  <programme start="20261220204800 +0000" stop="20261220210000 +0000" channel="turksatkablo-40">
-    <title lang="tr">Wilderness Cooking</title>
+  <programme start="20261220205300 +0000" stop="20261220214900 +0000" channel="turksatkablo-40">
+    <title lang="tr">Outdoor Builder</title>
   </programme>
   <programme start="20261219210000 +0000" stop="20261219221500 +0000" channel="turksatkablo-41">
     <title lang="tr">-</title>
@@ -26550,8 +26532,26 @@
   <programme start="20261220034500 +0000" stop="20261220035500 +0000" channel="turksatkablo-54">
     <title lang="tr">Detayların Tarihi</title>
   </programme>
-  <programme start="20261220035500 +0000" stop="20261220050000 +0000" channel="turksatkablo-54">
+  <programme start="20261220035500 +0000" stop="20261220040000 +0000" channel="turksatkablo-54">
     <title lang="tr">Doğada 1 Dakika</title>
+  </programme>
+  <programme start="20261220040000 +0000" stop="20261220040300 +0000" channel="turksatkablo-54">
+    <title lang="tr">İstiklal Marşı</title>
+  </programme>
+  <programme start="20261220040300 +0000" stop="20261220041500 +0000" channel="turksatkablo-54">
+    <title lang="tr">Yayınıma Hoş Geldiniz</title>
+  </programme>
+  <programme start="20261220041500 +0000" stop="20261220042500 +0000" channel="turksatkablo-54">
+    <title lang="tr">Peki Ne İşe Yarar</title>
+  </programme>
+  <programme start="20261220042500 +0000" stop="20261220043000 +0000" channel="turksatkablo-54">
+    <title lang="tr">Dijital Dünya Citizen Code</title>
+  </programme>
+  <programme start="20261220043000 +0000" stop="20261220044500 +0000" channel="turksatkablo-54">
+    <title lang="tr">Hadi Sen De Yap</title>
+  </programme>
+  <programme start="20261220044500 +0000" stop="20261220050000 +0000" channel="turksatkablo-54">
+    <title lang="tr">Bilim Avcıları</title>
   </programme>
   <programme start="20261220050000 +0000" stop="20261220051500 +0000" channel="turksatkablo-54">
     <title lang="tr">Z Tarımı</title>
@@ -26568,11 +26568,11 @@
   <programme start="20261220060500 +0000" stop="20261220062500 +0000" channel="turksatkablo-54">
     <title lang="tr">Lezzet Kapışması</title>
   </programme>
-  <programme start="20261220062500 +0000" stop="20261220080000 +0000" channel="turksatkablo-54">
-    <title lang="tr">Mirai</title>
+  <programme start="20261220062500 +0000" stop="20261220081000 +0000" channel="turksatkablo-54">
+    <title lang="tr">Whiplash</title>
   </programme>
-  <programme start="20261220080000 +0000" stop="20261220081500 +0000" channel="turksatkablo-54">
-    <title lang="tr">Günlük Hayatta İngilizce</title>
+  <programme start="20261220081000 +0000" stop="20261220081500 +0000" channel="turksatkablo-54">
+    <title lang="tr">Doğada 1 Dakika</title>
   </programme>
   <programme start="20261220081500 +0000" stop="20261220083000 +0000" channel="turksatkablo-54">
     <title lang="tr">Bilen Var Mı?</title>
@@ -34737,88 +34737,82 @@
   <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="turksatkablo-245">
     <title lang="tr">İtalya Basketbol Ligi</title>
   </programme>
-  <programme start="20261219210000 +0000" stop="20261219213000 +0000" channel="turksatkablo-246">
-    <title lang="tr">-</title>
+  <programme start="20261219210000 +0000" stop="20261219224500 +0000" channel="turksatkablo-246">
+    <title lang="tr">Kadın Futbol Süper Ligi</title>
   </programme>
-  <programme start="20261219213000 +0000" stop="20261219230000 +0000" channel="turksatkablo-246">
+  <programme start="20261219224500 +0000" stop="20261220001500 +0000" channel="turksatkablo-246">
     <title lang="tr">Voleybol: Efeler Ligi</title>
   </programme>
-  <programme start="20261219230000 +0000" stop="20261220004500 +0000" channel="turksatkablo-246">
-    <title lang="tr">Futbol: TFF U 16 Ligi</title>
+  <programme start="20261220001500 +0000" stop="20261220003000 +0000" channel="turksatkablo-246">
+    <title lang="tr">Gece Haberi</title>
   </programme>
-  <programme start="20261220004500 +0000" stop="20261220021500 +0000" channel="turksatkablo-246">
-    <title lang="tr">Maçın Ardından</title>
+  <programme start="20261220003000 +0000" stop="20261220020000 +0000" channel="turksatkablo-246">
+    <title lang="tr">Basketbol: Euroleague</title>
   </programme>
-  <programme start="20261220021500 +0000" stop="20261220040000 +0000" channel="turksatkablo-246">
-    <title lang="tr">Futbol: U17 Ligi</title>
+  <programme start="20261220020000 +0000" stop="20261220024500 +0000" channel="turksatkablo-246">
+    <title lang="tr">Euroleague Yolculuğu</title>
   </programme>
-  <programme start="20261220040000 +0000" stop="20261220060000 +0000" channel="turksatkablo-246">
+  <programme start="20261220024500 +0000" stop="20261220041500 +0000" channel="turksatkablo-246">
     <title lang="tr">SACA Kampüs</title>
   </programme>
-  <programme start="20261220060000 +0000" stop="20261220063000 +0000" channel="turksatkablo-246">
+  <programme start="20261220041500 +0000" stop="20261220044500 +0000" channel="turksatkablo-246">
     <title lang="tr">Spor Okulları</title>
+  </programme>
+  <programme start="20261220044500 +0000" stop="20261220063000 +0000" channel="turksatkablo-246">
+    <title lang="tr">Kadın Futbol Süper Ligi</title>
   </programme>
   <programme start="20261220063000 +0000" stop="20261220064500 +0000" channel="turksatkablo-246">
     <title lang="tr">Tarihte Bugün</title>
   </programme>
-  <programme start="20261220064500 +0000" stop="20261220070000 +0000" channel="turksatkablo-246">
-    <title lang="tr">Süper Yıldızlar</title>
+  <programme start="20261220064500 +0000" stop="20261220081500 +0000" channel="turksatkablo-246">
+    <title lang="tr">Basketbol: Euroleague</title>
   </programme>
-  <programme start="20261220070000 +0000" stop="20261220080000 +0000" channel="turksatkablo-246">
-    <title lang="tr">Tarih Ve Fenerbahçe</title>
+  <programme start="20261220081500 +0000" stop="20261220090000 +0000" channel="turksatkablo-246">
+    <title lang="tr">Euroleague Yolculuğu</title>
   </programme>
-  <programme start="20261220080000 +0000" stop="20261220090500 +0000" channel="turksatkablo-246">
-    <title lang="tr">Voleybol: Efeler Ligi</title>
-  </programme>
-  <programme start="20261220090500 +0000" stop="20261220091500 +0000" channel="turksatkablo-246">
+  <programme start="20261220090000 +0000" stop="20261220091500 +0000" channel="turksatkablo-246">
     <title lang="tr">Haber</title>
   </programme>
   <programme start="20261220091500 +0000" stop="20261220093000 +0000" channel="turksatkablo-246">
     <title lang="tr">Tarihte Bugün</title>
   </programme>
-  <programme start="20261220093000 +0000" stop="20261220094500 +0000" channel="turksatkablo-246">
+  <programme start="20261220093000 +0000" stop="20261220095000 +0000" channel="turksatkablo-246">
     <title lang="tr">45 Fenerium Saati</title>
   </programme>
-  <programme start="20261220094500 +0000" stop="20261220100000 +0000" channel="turksatkablo-246">
-    <title lang="tr">Maç Başlıyor</title>
+  <programme start="20261220095000 +0000" stop="20261220100000 +0000" channel="turksatkablo-246">
+    <title lang="tr">İkon</title>
   </programme>
   <programme start="20261220100000 +0000" stop="20261220114500 +0000" channel="turksatkablo-246">
-    <title lang="tr">Basketbol: Kadınlar Süper Ligi</title>
+    <title lang="tr">Futbol: TFF U14 Ligi</title>
   </programme>
-  <programme start="20261220114500 +0000" stop="20261220124500 +0000" channel="turksatkablo-246">
-    <title lang="tr">Spor Okulları</title>
+  <programme start="20261220114500 +0000" stop="20261220120000 +0000" channel="turksatkablo-246">
+    <title lang="tr">Tarihte Bugün</title>
   </programme>
-  <programme start="20261220124500 +0000" stop="20261220130000 +0000" channel="turksatkablo-246">
-    <title lang="tr">Süper Yıldızlar</title>
+  <programme start="20261220120000 +0000" stop="20261220140000 +0000" channel="turksatkablo-246">
+    <title lang="tr">Futbol: TFF U 15 Ligi</title>
   </programme>
-  <programme start="20261220130000 +0000" stop="20261220131500 +0000" channel="turksatkablo-246">
-    <title lang="tr">Haber</title>
+  <programme start="20261220140000 +0000" stop="20261220141500 +0000" channel="turksatkablo-246">
+    <title lang="tr">45 Fenerium Saati</title>
   </programme>
-  <programme start="20261220131500 +0000" stop="20261220142000 +0000" channel="turksatkablo-246">
+  <programme start="20261220141500 +0000" stop="20261220154500 +0000" channel="turksatkablo-246">
     <title lang="tr">Voleybol: Efeler Ligi</title>
   </programme>
-  <programme start="20261220142000 +0000" stop="20261220160700 +0000" channel="turksatkablo-246">
-    <title lang="tr">Futbol: TFF U 16 Ligi</title>
+  <programme start="20261220154500 +0000" stop="20261220160700 +0000" channel="turksatkablo-246">
+    <title lang="tr">Tarihte Bugün</title>
   </programme>
   <programme start="20261220160700 +0000" stop="20261220163000 +0000" channel="turksatkablo-246">
     <title lang="tr">Ana Haber</title>
   </programme>
-  <programme start="20261220163000 +0000" stop="20261220170000 +0000" channel="turksatkablo-246">
-    <title lang="tr">Spor Okulları</title>
+  <programme start="20261220163000 +0000" stop="20261220180000 +0000" channel="turksatkablo-246">
+    <title lang="tr">Basketbol: Kadınlar Süper Ligi</title>
   </programme>
-  <programme start="20261220170000 +0000" stop="20261220173000 +0000" channel="turksatkablo-246">
-    <title lang="tr">Maç Başlıyor</title>
+  <programme start="20261220180000 +0000" stop="20261220184500 +0000" channel="turksatkablo-246">
+    <title lang="tr">Euroleague Yolculuğu</title>
   </programme>
-  <programme start="20261220173000 +0000" stop="20261220193000 +0000" channel="turksatkablo-246">
-    <title lang="tr">Basketbol: Euroleague Maç Havası</title>
+  <programme start="20261220184500 +0000" stop="20261220203000 +0000" channel="turksatkablo-246">
+    <title lang="tr">Kadın Futbol Süper Ligi</title>
   </programme>
-  <programme start="20261220193000 +0000" stop="20261220200000 +0000" channel="turksatkablo-246">
-    <title lang="tr">Maçın Ardından</title>
-  </programme>
-  <programme start="20261220200000 +0000" stop="20261220202000 +0000" channel="turksatkablo-246">
-    <title lang="tr">Smaçör</title>
-  </programme>
-  <programme start="20261220202000 +0000" stop="20261220204500 +0000" channel="turksatkablo-246">
+  <programme start="20261220203000 +0000" stop="20261220204500 +0000" channel="turksatkablo-246">
     <title lang="tr">45 Fenerium Saati</title>
   </programme>
   <programme start="20261220204500 +0000" stop="20261220210000 +0000" channel="turksatkablo-246">
@@ -46530,158 +46524,35 @@
   <programme start="20261221200000 +0000" stop="20261221213000 +0000" channel="turksatkablo-39">
     <title lang="tr">Gün Sonu</title>
   </programme>
-  <programme start="20261220210000 +0000" stop="20261220212900 +0000" channel="turksatkablo-40">
-    <title lang="tr">Muratca</title>
+  <programme start="20261220210000 +0000" stop="20261220214900 +0000" channel="turksatkablo-40">
+    <title lang="tr">-</title>
   </programme>
-  <programme start="20261220212900 +0000" stop="20261220215000 +0000" channel="turksatkablo-40">
-    <title lang="tr">Asbjorn Olsen Berg Bushcraft</title>
+  <programme start="20261220214900 +0000" stop="20261220223200 +0000" channel="turksatkablo-40">
+    <title lang="tr">Rıhle</title>
   </programme>
-  <programme start="20261220215000 +0000" stop="20261220220900 +0000" channel="turksatkablo-40">
-    <title lang="tr">Faraway Village</title>
-  </programme>
-  <programme start="20261220220900 +0000" stop="20261220224000 +0000" channel="turksatkablo-40">
-    <title lang="tr">Faraway Village</title>
-  </programme>
-  <programme start="20261220224000 +0000" stop="20261220231700 +0000" channel="turksatkablo-40">
-    <title lang="tr">Faraway Village</title>
-  </programme>
-  <programme start="20261220231700 +0000" stop="20261220235900 +0000" channel="turksatkablo-40">
-    <title lang="tr">Hakan Karahan Doğada</title>
-  </programme>
-  <programme start="20261220235900 +0000" stop="20261221003600 +0000" channel="turksatkablo-40">
+  <programme start="20261220223200 +0000" stop="20261220231200 +0000" channel="turksatkablo-40">
     <title lang="tr">Farm Tales</title>
   </programme>
-  <programme start="20261221003600 +0000" stop="20261221011200 +0000" channel="turksatkablo-40">
-    <title lang="tr">Kend Hayatı</title>
+  <programme start="20261220231200 +0000" stop="20261220232800 +0000" channel="turksatkablo-40">
+    <title lang="tr">Wilderness Cooking</title>
   </programme>
-  <programme start="20261221011200 +0000" stop="20261221014200 +0000" channel="turksatkablo-40">
-    <title lang="tr">Antik Seyyah</title>
+  <programme start="20261220232800 +0000" stop="20261220234700 +0000" channel="turksatkablo-40">
+    <title lang="tr">Wilderness Cooking</title>
   </programme>
-  <programme start="20261221014200 +0000" stop="20261221022700 +0000" channel="turksatkablo-40">
-    <title lang="tr">Str1ke Studioz</title>
+  <programme start="20261220234700 +0000" stop="20261221000000 +0000" channel="turksatkablo-40">
+    <title lang="tr">Wilderness Cooking</title>
   </programme>
-  <programme start="20261221022700 +0000" stop="20261221025700 +0000" channel="turksatkablo-40">
-    <title lang="tr">Hk Outdoors</title>
+  <programme start="20261221000000 +0000" stop="20261221002200 +0000" channel="turksatkablo-40">
+    <title lang="tr">Asbjorn Olsen Berg Bushcraft</title>
   </programme>
-  <programme start="20261221025700 +0000" stop="20261221032800 +0000" channel="turksatkablo-40">
-    <title lang="tr">Polissya Bushcraft</title>
+  <programme start="20261221002200 +0000" stop="20261221063400 +0000" channel="turksatkablo-40">
+    <title lang="tr">Hakan Karahan Doğada</title>
   </programme>
-  <programme start="20261221032800 +0000" stop="20261221040000 +0000" channel="turksatkablo-40">
-    <title lang="tr">Seyyarhane</title>
-  </programme>
-  <programme start="20261221040000 +0000" stop="20261221043000 +0000" channel="turksatkablo-40">
-    <title lang="tr">Explomo</title>
-  </programme>
-  <programme start="20261221043000 +0000" stop="20261221045000 +0000" channel="turksatkablo-40">
-    <title lang="tr">Explomo</title>
-  </programme>
-  <programme start="20261221045000 +0000" stop="20261221050800 +0000" channel="turksatkablo-40">
-    <title lang="tr">Polissya Bushcraft</title>
-  </programme>
-  <programme start="20261221050800 +0000" stop="20261221052100 +0000" channel="turksatkablo-40">
-    <title lang="tr">Amerika Depo Savaşları</title>
-  </programme>
-  <programme start="20261221052100 +0000" stop="20261221054100 +0000" channel="turksatkablo-40">
-    <title lang="tr">Amerika Depo Savaşları</title>
-  </programme>
-  <programme start="20261221054100 +0000" stop="20261221055600 +0000" channel="turksatkablo-40">
-    <title lang="tr">Amerika Depo Savaşları</title>
-  </programme>
-  <programme start="20261221055600 +0000" stop="20261221063800 +0000" channel="turksatkablo-40">
-    <title lang="tr">Evcins Home</title>
-  </programme>
-  <programme start="20261221063800 +0000" stop="20261221072500 +0000" channel="turksatkablo-40">
-    <title lang="tr">Evcins Home</title>
-  </programme>
-  <programme start="20261221072500 +0000" stop="20261221074600 +0000" channel="turksatkablo-40">
+  <programme start="20261221063400 +0000" stop="20261221123500 +0000" channel="turksatkablo-40">
     <title lang="tr">Visual Walk UK</title>
   </programme>
-  <programme start="20261221074600 +0000" stop="20261221082100 +0000" channel="turksatkablo-40">
-    <title lang="tr">Crazy Bushcraft</title>
-  </programme>
-  <programme start="20261221082100 +0000" stop="20261221085400 +0000" channel="turksatkablo-40">
-    <title lang="tr">Crazy Bushcraft</title>
-  </programme>
-  <programme start="20261221085400 +0000" stop="20261221091500 +0000" channel="turksatkablo-40">
-    <title lang="tr">Sweet Village</title>
-  </programme>
-  <programme start="20261221091500 +0000" stop="20261221093600 +0000" channel="turksatkablo-40">
-    <title lang="tr">Sweet Village</title>
-  </programme>
-  <programme start="20261221093600 +0000" stop="20261221094900 +0000" channel="turksatkablo-40">
-    <title lang="tr">Sweet Village</title>
-  </programme>
-  <programme start="20261221094900 +0000" stop="20261221102500 +0000" channel="turksatkablo-40">
-    <title lang="tr">Sweet Village</title>
-  </programme>
-  <programme start="20261221102500 +0000" stop="20261221104100 +0000" channel="turksatkablo-40">
-    <title lang="tr">Mr Wild Nature</title>
-  </programme>
-  <programme start="20261221104100 +0000" stop="20261221111000 +0000" channel="turksatkablo-40">
-    <title lang="tr">Mr Wild Nature</title>
-  </programme>
-  <programme start="20261221111000 +0000" stop="20261221112000 +0000" channel="turksatkablo-40">
-    <title lang="tr">Natur Cenk</title>
-  </programme>
-  <programme start="20261221112000 +0000" stop="20261221113300 +0000" channel="turksatkablo-40">
-    <title lang="tr">Natur Cenk</title>
-  </programme>
-  <programme start="20261221113300 +0000" stop="20261221115000 +0000" channel="turksatkablo-40">
-    <title lang="tr">Meaty Cheesy</title>
-  </programme>
-  <programme start="20261221115000 +0000" stop="20261221121000 +0000" channel="turksatkablo-40">
-    <title lang="tr">Meaty Cheesy</title>
-  </programme>
-  <programme start="20261221121000 +0000" stop="20261221122300 +0000" channel="turksatkablo-40">
-    <title lang="tr">Kanan Badalov</title>
-  </programme>
-  <programme start="20261221122300 +0000" stop="20261221124100 +0000" channel="turksatkablo-40">
-    <title lang="tr">Kanan Badalov</title>
-  </programme>
-  <programme start="20261221124100 +0000" stop="20261221132700 +0000" channel="turksatkablo-40">
-    <title lang="tr">Faraway Village</title>
-  </programme>
-  <programme start="20261221132700 +0000" stop="20261221135500 +0000" channel="turksatkablo-40">
-    <title lang="tr">Faraway Village</title>
-  </programme>
-  <programme start="20261221135500 +0000" stop="20261221143100 +0000" channel="turksatkablo-40">
-    <title lang="tr">Faraway Village</title>
-  </programme>
-  <programme start="20261221143100 +0000" stop="20261221150000 +0000" channel="turksatkablo-40">
-    <title lang="tr">Kend Hayatı</title>
-  </programme>
-  <programme start="20261221150000 +0000" stop="20261221153500 +0000" channel="turksatkablo-40">
-    <title lang="tr">Kend Hayatı</title>
-  </programme>
-  <programme start="20261221153500 +0000" stop="20261221160000 +0000" channel="turksatkablo-40">
+  <programme start="20261221123500 +0000" stop="20261221213300 +0000" channel="turksatkablo-40">
     <title lang="tr">Lesnoy-Craft</title>
-  </programme>
-  <programme start="20261221160000 +0000" stop="20261221165300 +0000" channel="turksatkablo-40">
-    <title lang="tr">Hisseden Adam</title>
-  </programme>
-  <programme start="20261221165300 +0000" stop="20261221172900 +0000" channel="turksatkablo-40">
-    <title lang="tr">Hisseden Adam</title>
-  </programme>
-  <programme start="20261221172900 +0000" stop="20261221180000 +0000" channel="turksatkablo-40">
-    <title lang="tr">Serkan Bilgin</title>
-  </programme>
-  <programme start="20261221180000 +0000" stop="20261221184400 +0000" channel="turksatkablo-40">
-    <title lang="tr">Serkan Bilgin</title>
-  </programme>
-  <programme start="20261221184400 +0000" stop="20261221192000 +0000" channel="turksatkablo-40">
-    <title lang="tr">Crazy Bushcraft</title>
-  </programme>
-  <programme start="20261221192000 +0000" stop="20261221195100 +0000" channel="turksatkablo-40">
-    <title lang="tr">Survival Liar</title>
-  </programme>
-  <programme start="20261221195100 +0000" stop="20261221201700 +0000" channel="turksatkablo-40">
-    <title lang="tr">Survival Liar</title>
-  </programme>
-  <programme start="20261221201700 +0000" stop="20261221204600 +0000" channel="turksatkablo-40">
-    <title lang="tr">Kend Hayatı</title>
-  </programme>
-  <programme start="20261221204600 +0000" stop="20261221213300 +0000" channel="turksatkablo-40">
-    <title lang="tr">Kend Hayatı</title>
   </programme>
   <programme start="20261220210000 +0000" stop="20261220213000 +0000" channel="turksatkablo-41">
     <title lang="tr">-</title>
@@ -48984,20 +48855,8 @@
   <programme start="20261221034500 +0000" stop="20261221035500 +0000" channel="turksatkablo-54">
     <title lang="tr">Edep Sen Ne Güzel Şeysin</title>
   </programme>
-  <programme start="20261221035500 +0000" stop="20261221040000 +0000" channel="turksatkablo-54">
+  <programme start="20261221035500 +0000" stop="20261221050000 +0000" channel="turksatkablo-54">
     <title lang="tr">Doğada 1 Dakika</title>
-  </programme>
-  <programme start="20261221040000 +0000" stop="20261221040300 +0000" channel="turksatkablo-54">
-    <title lang="tr">İstiklal Marşı</title>
-  </programme>
-  <programme start="20261221040300 +0000" stop="20261221043000 +0000" channel="turksatkablo-54">
-    <title lang="tr">Sanat Ninjası "Art Ninja"</title>
-  </programme>
-  <programme start="20261221043000 +0000" stop="20261221044500 +0000" channel="turksatkablo-54">
-    <title lang="tr">Merak Ettim</title>
-  </programme>
-  <programme start="20261221044500 +0000" stop="20261221050000 +0000" channel="turksatkablo-54">
-    <title lang="tr">Bilim Avcıları</title>
   </programme>
   <programme start="20261221050000 +0000" stop="20261221053000 +0000" channel="turksatkablo-54">
     <title lang="tr">Olay Yeri İnsan Vücudu</title>
@@ -57246,26 +57105,32 @@
   <programme start="20261220210000 +0000" stop="20261220223000 +0000" channel="turksatkablo-246">
     <title lang="tr">Basketbol: Kadınlar Süper Ligi</title>
   </programme>
-  <programme start="20261220223000 +0000" stop="20261220230000 +0000" channel="turksatkablo-246">
-    <title lang="tr">Maçın Ardından</title>
+  <programme start="20261220223000 +0000" stop="20261221000000 +0000" channel="turksatkablo-246">
+    <title lang="tr">Basketbol: Euroleague</title>
   </programme>
-  <programme start="20261220230000 +0000" stop="20261221003000 +0000" channel="turksatkablo-246">
-    <title lang="tr">Basketbol: Kadınlar Süper Ligi</title>
+  <programme start="20261221000000 +0000" stop="20261221004500 +0000" channel="turksatkablo-246">
+    <title lang="tr">Euroleague Yolculuğu</title>
   </programme>
-  <programme start="20261221003000 +0000" stop="20261221004500 +0000" channel="turksatkablo-246">
+  <programme start="20261221004500 +0000" stop="20261221010000 +0000" channel="turksatkablo-246">
     <title lang="tr">Gece Haberi</title>
   </programme>
-  <programme start="20261221004500 +0000" stop="20261221014500 +0000" channel="turksatkablo-246">
-    <title lang="tr">Voleybol: Efeler Ligi</title>
+  <programme start="20261221010000 +0000" stop="20261221023000 +0000" channel="turksatkablo-246">
+    <title lang="tr">Futbol: TFF U14 Ligi</title>
   </programme>
-  <programme start="20261221014500 +0000" stop="20261221020000 +0000" channel="turksatkablo-246">
-    <title lang="tr">Smaçör</title>
+  <programme start="20261221023000 +0000" stop="20261221030000 +0000" channel="turksatkablo-246">
+    <title lang="tr">Spor Okulları</title>
   </programme>
-  <programme start="20261221020000 +0000" stop="20261221034500 +0000" channel="turksatkablo-246">
-    <title lang="tr">Futbol: U17 Ligi</title>
+  <programme start="20261221030000 +0000" stop="20261221043000 +0000" channel="turksatkablo-246">
+    <title lang="tr">Futbol: TFF U 15 Ligi</title>
   </programme>
-  <programme start="20261221034500 +0000" stop="20261221062500 +0000" channel="turksatkablo-246">
-    <title lang="tr">SACA Kampüs</title>
+  <programme start="20261221043000 +0000" stop="20261221060000 +0000" channel="turksatkablo-246">
+    <title lang="tr">Basketbol: Euroleague</title>
+  </programme>
+  <programme start="20261221060000 +0000" stop="20261221062000 +0000" channel="turksatkablo-246">
+    <title lang="tr">45 Fenerium Saati</title>
+  </programme>
+  <programme start="20261221062000 +0000" stop="20261221062500 +0000" channel="turksatkablo-246">
+    <title lang="tr">İkon</title>
   </programme>
   <programme start="20261221062500 +0000" stop="20261221073000 +0000" channel="turksatkablo-246">
     <title lang="tr">Voleybol: Efeler Ligi</title>
