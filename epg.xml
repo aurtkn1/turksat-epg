@@ -1053,7 +1053,7 @@
   <programme start="20261224165500 +0000" stop="20261224170000 +0000" channel="turksatkablo-22">
     <title lang="tr">İddiaların Aksine</title>
   </programme>
-  <programme start="20261224170000 +0000" stop="20261224234000 +0000" channel="turksatkablo-22">
+  <programme start="20261224170000 +0000" stop="20261224230000 +0000" channel="turksatkablo-22">
     <title lang="tr">Güneşli Günler</title>
   </programme>
   <programme start="20261223210000 +0000" stop="20261223230000 +0000" channel="turksatkablo-23">
@@ -1257,19 +1257,19 @@
   <programme start="20261224094500 +0000" stop="20261224120000 +0000" channel="turksatkablo-28">
     <title lang="tr">Yasak Elma</title>
   </programme>
-  <programme start="20261224120000 +0000" stop="20261224143000 +0000" channel="turksatkablo-28">
+  <programme start="20261224120000 +0000" stop="20261224144500 +0000" channel="turksatkablo-28">
     <title lang="tr">Anne Yarısı</title>
   </programme>
-  <programme start="20261224143000 +0000" stop="20261224160000 +0000" channel="turksatkablo-28">
+  <programme start="20261224144500 +0000" stop="20261224160000 +0000" channel="turksatkablo-28">
     <title lang="tr">Ali İhsan Varol İle Kumbara</title>
   </programme>
   <programme start="20261224160000 +0000" stop="20261224170000 +0000" channel="turksatkablo-28">
     <title lang="tr">Ozan Gündoğdu İle Now Ana Haber</title>
   </programme>
-  <programme start="20261224170000 +0000" stop="20261224194500 +0000" channel="turksatkablo-28">
-    <title lang="tr">Avengers: Endgame</title>
+  <programme start="20261224170000 +0000" stop="20261224190000 +0000" channel="turksatkablo-28">
+    <title lang="tr">Doktor Civanım</title>
   </programme>
-  <programme start="20261224194500 +0000" stop="20261224224500 +0000" channel="turksatkablo-28">
+  <programme start="20261224190000 +0000" stop="20261224220000 +0000" channel="turksatkablo-28">
     <title lang="tr">Anne Yarısı</title>
   </programme>
   <programme start="20261223210000 +0000" stop="20261223211500 +0000" channel="turksatkablo-29">
@@ -5430,92 +5430,92 @@
   <programme start="20261224203000 +0000" stop="20261225040000 +0000" channel="turksatkablo-65">
     <title lang="tr">Gece Ajansı</title>
   </programme>
-  <programme start="20261223210000 +0000" stop="20261224040000 +0000" channel="turksatkablo-66">
+  <programme start="20261223210000 +0000" stop="20261224050000 +0000" channel="turksatkablo-66">
     <title lang="tr">Bir Ömür Seninle</title>
   </programme>
-  <programme start="20261224040000 +0000" stop="20261224054000 +0000" channel="turksatkablo-66">
+  <programme start="20261224050000 +0000" stop="20261224064000 +0000" channel="turksatkablo-66">
     <title lang="tr">Sabah Haber</title>
   </programme>
-  <programme start="20261224054000 +0000" stop="20261224055500 +0000" channel="turksatkablo-66">
+  <programme start="20261224064000 +0000" stop="20261224065500 +0000" channel="turksatkablo-66">
     <title lang="tr">Hava Durumu</title>
   </programme>
-  <programme start="20261224055500 +0000" stop="20261224060000 +0000" channel="turksatkablo-66">
+  <programme start="20261224065500 +0000" stop="20261224070000 +0000" channel="turksatkablo-66">
     <title lang="tr">Spor Turu</title>
   </programme>
-  <programme start="20261224060000 +0000" stop="20261224070000 +0000" channel="turksatkablo-66">
-    <title lang="tr">Manşet +</title>
+  <programme start="20261224070000 +0000" stop="20261224073000 +0000" channel="turksatkablo-66">
+    <title lang="tr">Sabah Haber</title>
   </programme>
-  <programme start="20261224070000 +0000" stop="20261224080000 +0000" channel="turksatkablo-66">
+  <programme start="20261224073000 +0000" stop="20261224080000 +0000" channel="turksatkablo-66">
     <title lang="tr">Spor Gündemi</title>
   </programme>
-  <programme start="20261224080000 +0000" stop="20261224080500 +0000" channel="turksatkablo-66">
+  <programme start="20261224080000 +0000" stop="20261224090000 +0000" channel="turksatkablo-66">
+    <title lang="tr">Manşet +</title>
+  </programme>
+  <programme start="20261224090000 +0000" stop="20261224090500 +0000" channel="turksatkablo-66">
     <title lang="tr">Kısa Haber</title>
   </programme>
-  <programme start="20261224080500 +0000" stop="20261224081500 +0000" channel="turksatkablo-66">
+  <programme start="20261224090500 +0000" stop="20261224091500 +0000" channel="turksatkablo-66">
     <title lang="tr">İngilizce - Rumca Haberler</title>
   </programme>
-  <programme start="20261224081500 +0000" stop="20261224090000 +0000" channel="turksatkablo-66">
+  <programme start="20261224091500 +0000" stop="20261224100000 +0000" channel="turksatkablo-66">
     <title lang="tr">Sağlıklı Yaşam</title>
   </programme>
-  <programme start="20261224090000 +0000" stop="20261224100000 +0000" channel="turksatkablo-66">
+  <programme start="20261224100000 +0000" stop="20261224110000 +0000" channel="turksatkablo-66">
     <title lang="tr">Gündem+</title>
   </programme>
-  <programme start="20261224100000 +0000" stop="20261224103000 +0000" channel="turksatkablo-66">
+  <programme start="20261224110000 +0000" stop="20261224113000 +0000" channel="turksatkablo-66">
     <title lang="tr">Gün Ortası</title>
   </programme>
-  <programme start="20261224103000 +0000" stop="20261224104000 +0000" channel="turksatkablo-66">
+  <programme start="20261224113000 +0000" stop="20261224114000 +0000" channel="turksatkablo-66">
     <title lang="tr">Rumca Haberler</title>
   </programme>
-  <programme start="20261224104000 +0000" stop="20261224110000 +0000" channel="turksatkablo-66">
+  <programme start="20261224114000 +0000" stop="20261224120000 +0000" channel="turksatkablo-66">
     <title lang="tr">İngilizce Haberler</title>
-  </programme>
-  <programme start="20261224110000 +0000" stop="20261224120000 +0000" channel="turksatkablo-66">
-    <title lang="tr">Güne Özel</title>
   </programme>
   <programme start="20261224120000 +0000" stop="20261224130000 +0000" channel="turksatkablo-66">
-    <title lang="tr">Yaşama Sanatı</title>
+    <title lang="tr">Güne Özel</title>
   </programme>
   <programme start="20261224130000 +0000" stop="20261224140000 +0000" channel="turksatkablo-66">
+    <title lang="tr">Yaşama Sanatı</title>
+  </programme>
+  <programme start="20261224140000 +0000" stop="20261224150000 +0000" channel="turksatkablo-66">
     <title lang="tr">Açık Konuşalım</title>
   </programme>
-  <programme start="20261224140000 +0000" stop="20261224140500 +0000" channel="turksatkablo-66">
+  <programme start="20261224150000 +0000" stop="20261224150500 +0000" channel="turksatkablo-66">
     <title lang="tr">Kısa Haber</title>
   </programme>
-  <programme start="20261224140500 +0000" stop="20261224150000 +0000" channel="turksatkablo-66">
+  <programme start="20261224150500 +0000" stop="20261224160000 +0000" channel="turksatkablo-66">
     <title lang="tr">En Sağlıklı Sohbetler</title>
   </programme>
-  <programme start="20261224150000 +0000" stop="20261224160000 +0000" channel="turksatkablo-66">
+  <programme start="20261224160000 +0000" stop="20261224170000 +0000" channel="turksatkablo-66">
     <title lang="tr">Üreten Kadınlar</title>
   </programme>
-  <programme start="20261224160000 +0000" stop="20261224163500 +0000" channel="turksatkablo-66">
+  <programme start="20261224170000 +0000" stop="20261224173500 +0000" channel="turksatkablo-66">
     <title lang="tr">Ana Haber</title>
   </programme>
-  <programme start="20261224163500 +0000" stop="20261224164500 +0000" channel="turksatkablo-66">
+  <programme start="20261224173500 +0000" stop="20261224174500 +0000" channel="turksatkablo-66">
     <title lang="tr">Rumca Haberler</title>
   </programme>
-  <programme start="20261224164500 +0000" stop="20261224165500 +0000" channel="turksatkablo-66">
+  <programme start="20261224174500 +0000" stop="20261224175500 +0000" channel="turksatkablo-66">
     <title lang="tr">İngilizce Haberler</title>
   </programme>
-  <programme start="20261224165500 +0000" stop="20261224170000 +0000" channel="turksatkablo-66">
+  <programme start="20261224175500 +0000" stop="20261224180000 +0000" channel="turksatkablo-66">
     <title lang="tr">Spor Para Hava</title>
   </programme>
-  <programme start="20261224170000 +0000" stop="20261224180000 +0000" channel="turksatkablo-66">
+  <programme start="20261224180000 +0000" stop="20261224190000 +0000" channel="turksatkablo-66">
     <title lang="tr">Söyleyecek Sözümüz Var</title>
   </programme>
-  <programme start="20261224180000 +0000" stop="20261224190000 +0000" channel="turksatkablo-66">
+  <programme start="20261224190000 +0000" stop="20261224200000 +0000" channel="turksatkablo-66">
     <title lang="tr">Konser</title>
   </programme>
-  <programme start="20261224190000 +0000" stop="20261224190500 +0000" channel="turksatkablo-66">
+  <programme start="20261224200000 +0000" stop="20261224200500 +0000" channel="turksatkablo-66">
     <title lang="tr">Gün Sonu</title>
   </programme>
-  <programme start="20261224190500 +0000" stop="20261224191500 +0000" channel="turksatkablo-66">
+  <programme start="20261224200500 +0000" stop="20261224201500 +0000" channel="turksatkablo-66">
     <title lang="tr">Trendyol 1. Lig Haftanın Golleri</title>
   </programme>
-  <programme start="20261224191500 +0000" stop="20261224200000 +0000" channel="turksatkablo-66">
+  <programme start="20261224201500 +0000" stop="20261224210000 +0000" channel="turksatkablo-66">
     <title lang="tr">Eğitime Dair Her Şey</title>
-  </programme>
-  <programme start="20261224200000 +0000" stop="20261225040000 +0000" channel="turksatkablo-66">
-    <title lang="tr">Estetik Dokunuşlar</title>
   </programme>
   <programme start="20261223210000 +0000" stop="20261223213000 +0000" channel="turksatkablo-67">
     <title lang="tr">-</title>
@@ -7822,7 +7822,7 @@
     <title lang="tr">Witness</title>
   </programme>
   <programme start="20261224130000 +0000" stop="20261224140000 +0000" channel="turksatkablo-96">
-    <title lang="tr">NEWSHOUR: The World Now</title>
+    <title lang="tr">Newshour</title>
   </programme>
   <programme start="20261224140000 +0000" stop="20261224143000 +0000" channel="turksatkablo-96">
     <title lang="tr">News Live</title>
@@ -7831,7 +7831,7 @@
     <title lang="tr">Al Jazeera Explains</title>
   </programme>
   <programme start="20261224150000 +0000" stop="20261224160000 +0000" channel="turksatkablo-96">
-    <title lang="tr">NEWSHOUR: The Wider Story</title>
+    <title lang="tr">Newshour</title>
   </programme>
   <programme start="20261224160000 +0000" stop="20261224163000 +0000" channel="turksatkablo-96">
     <title lang="tr">News Live</title>
@@ -7840,7 +7840,7 @@
     <title lang="tr">Witness</title>
   </programme>
   <programme start="20261224170000 +0000" stop="20261224173000 +0000" channel="turksatkablo-96">
-    <title lang="tr">NEWS 30min: Lives in Focus</title>
+    <title lang="tr">News Live</title>
   </programme>
   <programme start="20261224173000 +0000" stop="20261224180000 +0000" channel="turksatkablo-96">
     <title lang="tr">Inside Story</title>
@@ -10239,14 +10239,17 @@
   <programme start="20261224140000 +0000" stop="20261224143000 +0000" channel="turksatkablo-140">
     <title lang="tr">Region xəbərləri</title>
   </programme>
-  <programme start="20261224143000 +0000" stop="20261224160000 +0000" channel="turksatkablo-140">
+  <programme start="20261224143000 +0000" stop="20261224153000 +0000" channel="turksatkablo-140">
     <title lang="tr">Axşama Doğru</title>
+  </programme>
+  <programme start="20261224153000 +0000" stop="20261224160000 +0000" channel="turksatkablo-140">
+    <title lang="tr">Belgesel</title>
   </programme>
   <programme start="20261224160000 +0000" stop="20261224170000 +0000" channel="turksatkablo-140">
     <title lang="tr">Aztv xəbər</title>
   </programme>
   <programme start="20261224170000 +0000" stop="20261224173000 +0000" channel="turksatkablo-140">
-    <title lang="tr">Meqalayihə - Azərbaycan</title>
+    <title lang="tr">Belgesel</title>
   </programme>
   <programme start="20261224173000 +0000" stop="20261224190000 +0000" channel="turksatkablo-140">
     <title lang="tr">Yekun...</title>
@@ -11775,28 +11778,28 @@
   <programme start="20261224020000 +0000" stop="20261224030000 +0000" channel="turksatkablo-223">
     <title lang="tr">Spor Gecesi</title>
   </programme>
-  <programme start="20261224030000 +0000" stop="20261224040000 +0000" channel="turksatkablo-223">
+  <programme start="20261224030000 +0000" stop="20261224040100 +0000" channel="turksatkablo-223">
     <title lang="tr">Trendyol Süper Lig Maç Özetleri</title>
   </programme>
-  <programme start="20261224040000 +0000" stop="20261224050000 +0000" channel="turksatkablo-223">
+  <programme start="20261224040100 +0000" stop="20261224050100 +0000" channel="turksatkablo-223">
     <title lang="tr">Spor Gecesi</title>
   </programme>
-  <programme start="20261224050000 +0000" stop="20261224060000 +0000" channel="turksatkablo-223">
+  <programme start="20261224050100 +0000" stop="20261224060100 +0000" channel="turksatkablo-223">
     <title lang="tr">Premier League Maç Özetleri</title>
   </programme>
-  <programme start="20261224060000 +0000" stop="20261224065900 +0000" channel="turksatkablo-223">
+  <programme start="20261224060100 +0000" stop="20261224070100 +0000" channel="turksatkablo-223">
     <title lang="tr">beIN Sabah</title>
   </programme>
-  <programme start="20261224065900 +0000" stop="20261224080000 +0000" channel="turksatkablo-223">
+  <programme start="20261224070100 +0000" stop="20261224080100 +0000" channel="turksatkablo-223">
     <title lang="tr">Basketbol Süper Lig Özetler</title>
   </programme>
-  <programme start="20261224080000 +0000" stop="20261224085900 +0000" channel="turksatkablo-223">
+  <programme start="20261224080100 +0000" stop="20261224090000 +0000" channel="turksatkablo-223">
     <title lang="tr">BeIN Manşet</title>
   </programme>
-  <programme start="20261224085900 +0000" stop="20261224100000 +0000" channel="turksatkablo-223">
+  <programme start="20261224090000 +0000" stop="20261224095900 +0000" channel="turksatkablo-223">
     <title lang="tr">Trendyol Süper Lig Maç Özetleri</title>
   </programme>
-  <programme start="20261224100000 +0000" stop="20261224113000 +0000" channel="turksatkablo-223">
+  <programme start="20261224095900 +0000" stop="20261224113000 +0000" channel="turksatkablo-223">
     <title lang="tr">Gün Ortası</title>
   </programme>
   <programme start="20261224113000 +0000" stop="20261224120000 +0000" channel="turksatkablo-223">
@@ -11805,10 +11808,10 @@
   <programme start="20261224120000 +0000" stop="20261224134500 +0000" channel="turksatkablo-223">
     <title lang="tr">Futbol: Süper Lig</title>
   </programme>
-  <programme start="20261224134500 +0000" stop="20261224140000 +0000" channel="turksatkablo-223">
+  <programme start="20261224134500 +0000" stop="20261224140100 +0000" channel="turksatkablo-223">
     <title lang="tr">Portekiz Ligi Haftanın Golleri</title>
   </programme>
-  <programme start="20261224140000 +0000" stop="20261224143000 +0000" channel="turksatkablo-223">
+  <programme start="20261224140100 +0000" stop="20261224143000 +0000" channel="turksatkablo-223">
     <title lang="tr">Süper Lig Raporu</title>
   </programme>
   <programme start="20261224143000 +0000" stop="20261224150000 +0000" channel="turksatkablo-223">
@@ -11919,19 +11922,19 @@
   <programme start="20261224020000 +0000" stop="20261224040000 +0000" channel="turksatkablo-225">
     <title lang="tr">Snooker: Kuzey İrlanda Açık</title>
   </programme>
-  <programme start="20261224040000 +0000" stop="20261224073000 +0000" channel="turksatkablo-225">
+  <programme start="20261224040000 +0000" stop="20261224073300 +0000" channel="turksatkablo-225">
     <title lang="tr">Motosiklet: FIM Dayanıklılık Dünya Şampiyonası _Le Mans 24 Saat Yarışları</title>
   </programme>
-  <programme start="20261224073000 +0000" stop="20261224090000 +0000" channel="turksatkablo-225">
+  <programme start="20261224073300 +0000" stop="20261224085900 +0000" channel="turksatkablo-225">
     <title lang="tr">Snooker: Kuzey İrlanda Açık</title>
   </programme>
-  <programme start="20261224090000 +0000" stop="20261224100000 +0000" channel="turksatkablo-225">
+  <programme start="20261224085900 +0000" stop="20261224095900 +0000" channel="turksatkablo-225">
     <title lang="tr">Kayakla Atlama: Dünya Kupası</title>
   </programme>
-  <programme start="20261224100000 +0000" stop="20261224110000 +0000" channel="turksatkablo-225">
+  <programme start="20261224095900 +0000" stop="20261224110100 +0000" channel="turksatkablo-225">
     <title lang="tr">Alp Disiplini</title>
   </programme>
-  <programme start="20261224110000 +0000" stop="20261224130000 +0000" channel="turksatkablo-225">
+  <programme start="20261224110100 +0000" stop="20261224130000 +0000" channel="turksatkablo-225">
     <title lang="tr">Snooker: Kuzey İrlanda Açık</title>
   </programme>
   <programme start="20261224130000 +0000" stop="20261224134500 +0000" channel="turksatkablo-225">
@@ -11940,22 +11943,22 @@
   <programme start="20261224134500 +0000" stop="20261224143000 +0000" channel="turksatkablo-225">
     <title lang="tr">Biatlon: Dünya Kupası</title>
   </programme>
-  <programme start="20261224143000 +0000" stop="20261224151500 +0000" channel="turksatkablo-225">
+  <programme start="20261224143000 +0000" stop="20261224151600 +0000" channel="turksatkablo-225">
     <title lang="tr">Biatlon: Dünya Kupası</title>
   </programme>
-  <programme start="20261224151500 +0000" stop="20261224160000 +0000" channel="turksatkablo-225">
+  <programme start="20261224151600 +0000" stop="20261224160100 +0000" channel="turksatkablo-225">
     <title lang="tr">Biatlon: Dünya Kupası</title>
   </programme>
-  <programme start="20261224160000 +0000" stop="20261224170000 +0000" channel="turksatkablo-225">
+  <programme start="20261224160100 +0000" stop="20261224170300 +0000" channel="turksatkablo-225">
     <title lang="tr">Alp Disiplini</title>
   </programme>
-  <programme start="20261224170000 +0000" stop="20261224180000 +0000" channel="turksatkablo-225">
+  <programme start="20261224170300 +0000" stop="20261224180300 +0000" channel="turksatkablo-225">
     <title lang="tr">Yelkencilik The Ocean Race</title>
   </programme>
-  <programme start="20261224180000 +0000" stop="20261224190000 +0000" channel="turksatkablo-225">
+  <programme start="20261224180300 +0000" stop="20261224190200 +0000" channel="turksatkablo-225">
     <title lang="tr">Patika Koşusu: Golden Trail Dünya Serisi Sezon Özeti</title>
   </programme>
-  <programme start="20261224190000 +0000" stop="20261224210000 +0000" channel="turksatkablo-225">
+  <programme start="20261224190200 +0000" stop="20261224210200 +0000" channel="turksatkablo-225">
     <title lang="tr">Snooker: Dünya Şampiyonası</title>
   </programme>
   <programme start="20261223210000 +0000" stop="20261223220000 +0000" channel="turksatkablo-226">
@@ -12738,35 +12741,29 @@
   <programme start="20261224063000 +0000" stop="20261224064500 +0000" channel="turksatkablo-246">
     <title lang="tr">Tarihte Bugün</title>
   </programme>
-  <programme start="20261224064500 +0000" stop="20261224070000 +0000" channel="turksatkablo-246">
-    <title lang="tr">45 Fenerium Saati</title>
+  <programme start="20261224064500 +0000" stop="20261224083000 +0000" channel="turksatkablo-246">
+    <title lang="tr">Futbol: U17 Ligi</title>
   </programme>
-  <programme start="20261224070000 +0000" stop="20261224090000 +0000" channel="turksatkablo-246">
-    <title lang="tr">Voleybol: Efeler Ligi</title>
+  <programme start="20261224083000 +0000" stop="20261224085000 +0000" channel="turksatkablo-246">
+    <title lang="tr">Evladıma Miras Bu Sevda</title>
   </programme>
-  <programme start="20261224090000 +0000" stop="20261224091500 +0000" channel="turksatkablo-246">
-    <title lang="tr">Haber</title>
+  <programme start="20261224085000 +0000" stop="20261224090000 +0000" channel="turksatkablo-246">
+    <title lang="tr">İkon</title>
   </programme>
-  <programme start="20261224091500 +0000" stop="20261224093000 +0000" channel="turksatkablo-246">
-    <title lang="tr">Tarihte Bugün</title>
+  <programme start="20261224090000 +0000" stop="20261224100000 +0000" channel="turksatkablo-246">
+    <title lang="tr">Fenerbahçe Günlüğü</title>
   </programme>
-  <programme start="20261224093000 +0000" stop="20261224103000 +0000" channel="turksatkablo-246">
-    <title lang="tr">Yaşa Fenerbahçe</title>
-  </programme>
-  <programme start="20261224103000 +0000" stop="20261224110000 +0000" channel="turksatkablo-246">
-    <title lang="tr">One Day</title>
+  <programme start="20261224100000 +0000" stop="20261224110000 +0000" channel="turksatkablo-246">
+    <title lang="tr">Stüdyo Futbol</title>
   </programme>
   <programme start="20261224110000 +0000" stop="20261224111500 +0000" channel="turksatkablo-246">
     <title lang="tr">Haber</title>
   </programme>
   <programme start="20261224111500 +0000" stop="20261224113000 +0000" channel="turksatkablo-246">
-    <title lang="tr">Tarihte Bugün</title>
+    <title lang="tr">45 Fenerium Saati</title>
   </programme>
-  <programme start="20261224113000 +0000" stop="20261224123000 +0000" channel="turksatkablo-246">
-    <title lang="tr">40+</title>
-  </programme>
-  <programme start="20261224123000 +0000" stop="20261224130000 +0000" channel="turksatkablo-246">
-    <title lang="tr">Yaşayan Çınarlarımız</title>
+  <programme start="20261224113000 +0000" stop="20261224130000 +0000" channel="turksatkablo-246">
+    <title lang="tr">Basketbol: Euroleague</title>
   </programme>
   <programme start="20261224130000 +0000" stop="20261224131500 +0000" channel="turksatkablo-246">
     <title lang="tr">Haber</title>
@@ -12774,29 +12771,32 @@
   <programme start="20261224131500 +0000" stop="20261224133000 +0000" channel="turksatkablo-246">
     <title lang="tr">Tarihte Bugün</title>
   </programme>
-  <programme start="20261224133000 +0000" stop="20261224150000 +0000" channel="turksatkablo-246">
-    <title lang="tr">Basketbol: Kadınlar Süper Ligi</title>
+  <programme start="20261224133000 +0000" stop="20261224134500 +0000" channel="turksatkablo-246">
+    <title lang="tr">Haftaya Bakış</title>
   </programme>
-  <programme start="20261224150000 +0000" stop="20261224154500 +0000" channel="turksatkablo-246">
-    <title lang="tr">Tarih Ve Fenerbahçe</title>
+  <programme start="20261224134500 +0000" stop="20261224144000 +0000" channel="turksatkablo-246">
+    <title lang="tr">Fenerbahçe Günlüğü</title>
   </programme>
-  <programme start="20261224154500 +0000" stop="20261224160700 +0000" channel="turksatkablo-246">
-    <title lang="tr">Evladıma Miras Bu Sevda</title>
+  <programme start="20261224144000 +0000" stop="20261224160700 +0000" channel="turksatkablo-246">
+    <title lang="tr">Voleybol: Efeler Ligi</title>
   </programme>
   <programme start="20261224160700 +0000" stop="20261224163000 +0000" channel="turksatkablo-246">
     <title lang="tr">Ana Haber</title>
   </programme>
-  <programme start="20261224163000 +0000" stop="20261224183000 +0000" channel="turksatkablo-246">
-    <title lang="tr">Basketbol: Kadınlar Süper Ligi</title>
+  <programme start="20261224163000 +0000" stop="20261224164500 +0000" channel="turksatkablo-246">
+    <title lang="tr">Evladıma Miras Bu Sevda</title>
   </programme>
-  <programme start="20261224183000 +0000" stop="20261224193000 +0000" channel="turksatkablo-246">
-    <title lang="tr">Biz Bize</title>
+  <programme start="20261224164500 +0000" stop="20261224170000 +0000" channel="turksatkablo-246">
+    <title lang="tr">Haftaya Bakış</title>
   </programme>
-  <programme start="20261224193000 +0000" stop="20261224203000 +0000" channel="turksatkablo-246">
-    <title lang="tr">40+</title>
+  <programme start="20261224170000 +0000" stop="20261224180000 +0000" channel="turksatkablo-246">
+    <title lang="tr">Futbol Zirvesi</title>
   </programme>
-  <programme start="20261224203000 +0000" stop="20261224204500 +0000" channel="turksatkablo-246">
-    <title lang="tr">45 Fenerium Saati</title>
+  <programme start="20261224180000 +0000" stop="20261224194500 +0000" channel="turksatkablo-246">
+    <title lang="tr">Kadın Futbol Süper Ligi</title>
+  </programme>
+  <programme start="20261224194500 +0000" stop="20261224204500 +0000" channel="turksatkablo-246">
+    <title lang="tr">Gündem Özel</title>
   </programme>
   <programme start="20261224204500 +0000" stop="20261224210000 +0000" channel="turksatkablo-246">
     <title lang="tr">Gece Haberi</title>
@@ -15609,14 +15609,11 @@
   <programme start="20261224060000 +0000" stop="20261224062500 +0000" channel="turksatkablo-456">
     <title lang="tr">Mickey'nin Kulüp Evi+</title>
   </programme>
-  <programme start="20261224062500 +0000" stop="20261224065000 +0000" channel="turksatkablo-456">
+  <programme start="20261224062500 +0000" stop="20261224063500 +0000" channel="turksatkablo-456">
     <title lang="tr">Süper Kediler</title>
   </programme>
-  <programme start="20261224065000 +0000" stop="20261224065500 +0000" channel="turksatkablo-456">
-    <title lang="tr">Bluey</title>
-  </programme>
-  <programme start="20261224065500 +0000" stop="20261224070500 +0000" channel="turksatkablo-456">
-    <title lang="tr">Bluey</title>
+  <programme start="20261224063500 +0000" stop="20261224070500 +0000" channel="turksatkablo-456">
+    <title lang="tr">Prenses Sofia: Kraliyet Sihri</title>
   </programme>
   <programme start="20261224070500 +0000" stop="20261224071000 +0000" channel="turksatkablo-456">
     <title lang="tr">Bluey</title>
@@ -20793,7 +20790,7 @@
   <programme start="20261224165500 +0000" stop="20261224170000 +0000" channel="turksatkablo-900">
     <title lang="tr">İddiaların Aksine</title>
   </programme>
-  <programme start="20261224170000 +0000" stop="20261224234000 +0000" channel="turksatkablo-900">
+  <programme start="20261224170000 +0000" stop="20261224230000 +0000" channel="turksatkablo-900">
     <title lang="tr">Güneşli Günler</title>
   </programme>
   <programme start="20261223210000 +0000" stop="20261223211500 +0000" channel="turksatkablo-901">
@@ -20994,19 +20991,19 @@
   <programme start="20261224094500 +0000" stop="20261224120000 +0000" channel="turksatkablo-909">
     <title lang="tr">Yasak Elma</title>
   </programme>
-  <programme start="20261224120000 +0000" stop="20261224143000 +0000" channel="turksatkablo-909">
+  <programme start="20261224120000 +0000" stop="20261224144500 +0000" channel="turksatkablo-909">
     <title lang="tr">Anne Yarısı</title>
   </programme>
-  <programme start="20261224143000 +0000" stop="20261224160000 +0000" channel="turksatkablo-909">
+  <programme start="20261224144500 +0000" stop="20261224160000 +0000" channel="turksatkablo-909">
     <title lang="tr">Ali İhsan Varol İle Kumbara</title>
   </programme>
   <programme start="20261224160000 +0000" stop="20261224170000 +0000" channel="turksatkablo-909">
     <title lang="tr">Ozan Gündoğdu İle Now Ana Haber</title>
   </programme>
-  <programme start="20261224170000 +0000" stop="20261224194500 +0000" channel="turksatkablo-909">
-    <title lang="tr">Avengers: Endgame</title>
+  <programme start="20261224170000 +0000" stop="20261224190000 +0000" channel="turksatkablo-909">
+    <title lang="tr">Doktor Civanım</title>
   </programme>
-  <programme start="20261224194500 +0000" stop="20261224224500 +0000" channel="turksatkablo-909">
+  <programme start="20261224190000 +0000" stop="20261224220000 +0000" channel="turksatkablo-909">
     <title lang="tr">Anne Yarısı</title>
   </programme>
   <programme start="20261223210000 +0000" stop="20261223230000 +0000" channel="turksatkablo-910">
@@ -23037,13 +23034,16 @@
   <programme start="20261225201500 +0000" stop="20261225221500 +0000" channel="turksatkablo-13">
     <title lang="tr">Hayalimdeki Düğün</title>
   </programme>
-  <programme start="20261224210000 +0000" stop="20261224234000 +0000" channel="turksatkablo-22">
+  <programme start="20261224210000 +0000" stop="20261224230000 +0000" channel="turksatkablo-22">
     <title lang="tr">-</title>
   </programme>
-  <programme start="20261224234000 +0000" stop="20261225004500 +0000" channel="turksatkablo-22">
+  <programme start="20261224230000 +0000" stop="20261225000500 +0000" channel="turksatkablo-22">
+    <title lang="tr">Lingo Türkiye</title>
+  </programme>
+  <programme start="20261225000500 +0000" stop="20261225004000 +0000" channel="turksatkablo-22">
     <title lang="tr">Seksenler</title>
   </programme>
-  <programme start="20261225004500 +0000" stop="20261225024300 +0000" channel="turksatkablo-22">
+  <programme start="20261225004000 +0000" stop="20261225024300 +0000" channel="turksatkablo-22">
     <title lang="tr">Masumlar Apartmanı</title>
   </programme>
   <programme start="20261225024300 +0000" stop="20261225024500 +0000" channel="turksatkablo-22">
@@ -23056,7 +23056,7 @@
     <title lang="tr">Turgay Başyayla İle Lezzetli Tavsiye</title>
   </programme>
   <programme start="20261225043000 +0000" stop="20261225073000 +0000" channel="turksatkablo-22">
-    <title lang="tr">Yerli Dizi</title>
+    <title lang="tr">Güneşli Günler</title>
   </programme>
   <programme start="20261225073000 +0000" stop="20261225101500 +0000" channel="turksatkablo-22">
     <title lang="tr">Alişan İle Hayata Gülümse</title>
@@ -23115,11 +23115,11 @@
   <programme start="20261225160000 +0000" stop="20261225170000 +0000" channel="turksatkablo-23">
     <title lang="tr">ATV Ana Haber Bülteni</title>
   </programme>
-  <programme start="20261225170000 +0000" stop="20261225202000 +0000" channel="turksatkablo-23">
-    <title lang="tr">Sinema</title>
+  <programme start="20261225170000 +0000" stop="20261225192000 +0000" channel="turksatkablo-23">
+    <title lang="tr">Evde Tek Başına</title>
   </programme>
-  <programme start="20261225202000 +0000" stop="20261225232000 +0000" channel="turksatkablo-23">
-    <title lang="tr">Yerli Dizi</title>
+  <programme start="20261225192000 +0000" stop="20261225223000 +0000" channel="turksatkablo-23">
+    <title lang="tr">Altı Üstü Istanbul</title>
   </programme>
   <programme start="20261224210000 +0000" stop="20261224213000 +0000" channel="turksatkablo-24">
     <title lang="tr">-</title>
@@ -23181,8 +23181,11 @@
   <programme start="20261225160000 +0000" stop="20261225170000 +0000" channel="turksatkablo-25">
     <title lang="tr">Kanal D Ana Haber</title>
   </programme>
-  <programme start="20261225170000 +0000" stop="20261226000000 +0000" channel="turksatkablo-25">
+  <programme start="20261225170000 +0000" stop="20261225201500 +0000" channel="turksatkablo-25">
     <title lang="tr">Beyaz'la Joker</title>
+  </programme>
+  <programme start="20261225201500 +0000" stop="20261225230000 +0000" channel="turksatkablo-25">
+    <title lang="tr">Daha 17</title>
   </programme>
   <programme start="20261224210000 +0000" stop="20261224211500 +0000" channel="turksatkablo-26">
     <title lang="tr">-</title>
@@ -23262,13 +23265,13 @@
   <programme start="20261225191500 +0000" stop="20261225214500 +0000" channel="turksatkablo-27">
     <title lang="tr">Diriliş Ertuğrul</title>
   </programme>
-  <programme start="20261224210000 +0000" stop="20261224224500 +0000" channel="turksatkablo-28">
+  <programme start="20261224210000 +0000" stop="20261224220000 +0000" channel="turksatkablo-28">
     <title lang="tr">-</title>
   </programme>
-  <programme start="20261224224500 +0000" stop="20261224234500 +0000" channel="turksatkablo-28">
+  <programme start="20261224220000 +0000" stop="20261224231500 +0000" channel="turksatkablo-28">
     <title lang="tr">Ali İhsan Varol İle Kumbara</title>
   </programme>
-  <programme start="20261224234500 +0000" stop="20261225011500 +0000" channel="turksatkablo-28">
+  <programme start="20261224231500 +0000" stop="20261225011500 +0000" channel="turksatkablo-28">
     <title lang="tr">Yasak Elma</title>
   </programme>
   <programme start="20261225011500 +0000" stop="20261225030000 +0000" channel="turksatkablo-28">
@@ -23289,19 +23292,19 @@
   <programme start="20261225094500 +0000" stop="20261225120000 +0000" channel="turksatkablo-28">
     <title lang="tr">Yasak Elma</title>
   </programme>
-  <programme start="20261225120000 +0000" stop="20261225143000 +0000" channel="turksatkablo-28">
+  <programme start="20261225120000 +0000" stop="20261225144500 +0000" channel="turksatkablo-28">
     <title lang="tr">Ömür Usta</title>
   </programme>
-  <programme start="20261225143000 +0000" stop="20261225160000 +0000" channel="turksatkablo-28">
+  <programme start="20261225144500 +0000" stop="20261225160000 +0000" channel="turksatkablo-28">
     <title lang="tr">Ali İhsan Varol İle Kumbara</title>
   </programme>
   <programme start="20261225160000 +0000" stop="20261225170000 +0000" channel="turksatkablo-28">
     <title lang="tr">Ozan Gündoğdu İle Now Ana Haber</title>
   </programme>
-  <programme start="20261225170000 +0000" stop="20261225194500 +0000" channel="turksatkablo-28">
-    <title lang="tr">Ömür Usta</title>
+  <programme start="20261225170000 +0000" stop="20261225200000 +0000" channel="turksatkablo-28">
+    <title lang="tr">Yol Ayrımı</title>
   </programme>
-  <programme start="20261225194500 +0000" stop="20261225224500 +0000" channel="turksatkablo-28">
+  <programme start="20261225200000 +0000" stop="20261225230000 +0000" channel="turksatkablo-28">
     <title lang="tr">Yeraltı</title>
   </programme>
   <programme start="20261224210000 +0000" stop="20261224211500 +0000" channel="turksatkablo-29">
@@ -27232,82 +27235,76 @@
     <title lang="tr">Kur'an'ın İzinde</title>
   </programme>
   <programme start="20261225040000 +0000" stop="20261225044000 +0000" channel="turksatkablo-64">
-    <title lang="tr">Ketebe</title>
+    <title lang="tr">Yeni Bir Gün</title>
   </programme>
   <programme start="20261225044000 +0000" stop="20261225050000 +0000" channel="turksatkablo-64">
     <title lang="tr">Belgesel Kuşağı</title>
   </programme>
-  <programme start="20261225050000 +0000" stop="20261225055000 +0000" channel="turksatkablo-64">
-    <title lang="tr">Belgesel Kuşağı</title>
-  </programme>
-  <programme start="20261225055000 +0000" stop="20261225060000 +0000" channel="turksatkablo-64">
-    <title lang="tr">Belgesel Kuşağı</title>
+  <programme start="20261225050000 +0000" stop="20261225060000 +0000" channel="turksatkablo-64">
+    <title lang="tr">Yeni Bir Gün</title>
   </programme>
   <programme start="20261225060000 +0000" stop="20261225063000 +0000" channel="turksatkablo-64">
-    <title lang="tr">İlmihal</title>
+    <title lang="tr">Yeni Bir Gün</title>
   </programme>
   <programme start="20261225063000 +0000" stop="20261225070000 +0000" channel="turksatkablo-64">
-    <title lang="tr">İlmihal</title>
+    <title lang="tr">Parapolitik</title>
   </programme>
-  <programme start="20261225070000 +0000" stop="20261225073000 +0000" channel="turksatkablo-64">
-    <title lang="tr">Haber</title>
+  <programme start="20261225070000 +0000" stop="20261225080000 +0000" channel="turksatkablo-64">
+    <title lang="tr">Parapolitik</title>
   </programme>
-  <programme start="20261225073000 +0000" stop="20261225080000 +0000" channel="turksatkablo-64">
+  <programme start="20261225080000 +0000" stop="20261225085300 +0000" channel="turksatkablo-64">
+    <title lang="tr">Parapolitik</title>
+  </programme>
+  <programme start="20261225085300 +0000" stop="20261225090000 +0000" channel="turksatkablo-64">
+    <title lang="tr">Editör Anlatıyor</title>
+  </programme>
+  <programme start="20261225090000 +0000" stop="20261225094000 +0000" channel="turksatkablo-64">
+    <title lang="tr">Haber Merkezi</title>
+  </programme>
+  <programme start="20261225094000 +0000" stop="20261225100000 +0000" channel="turksatkablo-64">
     <title lang="tr">Belgesel Kuşağı</title>
   </programme>
-  <programme start="20261225080000 +0000" stop="20261225083000 +0000" channel="turksatkablo-64">
-    <title lang="tr">Haber</title>
+  <programme start="20261225100000 +0000" stop="20261225102000 +0000" channel="turksatkablo-64">
+    <title lang="tr">Haber Merkezi</title>
   </programme>
-  <programme start="20261225083000 +0000" stop="20261225090000 +0000" channel="turksatkablo-64">
-    <title lang="tr">Belgesel Kuşağı</title>
+  <programme start="20261225102000 +0000" stop="20261225110000 +0000" channel="turksatkablo-64">
+    <title lang="tr">Cuma Namazı</title>
   </programme>
-  <programme start="20261225090000 +0000" stop="20261225093000 +0000" channel="turksatkablo-64">
-    <title lang="tr">Haber</title>
+  <programme start="20261225110000 +0000" stop="20261225114500 +0000" channel="turksatkablo-64">
+    <title lang="tr">Haber Merkezi</title>
   </programme>
-  <programme start="20261225093000 +0000" stop="20261225100000 +0000" channel="turksatkablo-64">
-    <title lang="tr">Belgesel Kuşağı</title>
+  <programme start="20261225114500 +0000" stop="20261225120000 +0000" channel="turksatkablo-64">
+    <title lang="tr">Editör Anlatıyor</title>
   </programme>
-  <programme start="20261225100000 +0000" stop="20261225110000 +0000" channel="turksatkablo-64">
-    <title lang="tr">Haber</title>
+  <programme start="20261225120000 +0000" stop="20261225124500 +0000" channel="turksatkablo-64">
+    <title lang="tr">Haber Merkezi</title>
   </programme>
-  <programme start="20261225110000 +0000" stop="20261225113000 +0000" channel="turksatkablo-64">
-    <title lang="tr">Haber</title>
-  </programme>
-  <programme start="20261225113000 +0000" stop="20261225120000 +0000" channel="turksatkablo-64">
-    <title lang="tr">Belgesel Kuşağı</title>
-  </programme>
-  <programme start="20261225120000 +0000" stop="20261225123000 +0000" channel="turksatkablo-64">
-    <title lang="tr">Haber</title>
-  </programme>
-  <programme start="20261225123000 +0000" stop="20261225130000 +0000" channel="turksatkablo-64">
-    <title lang="tr">Belgesel Kuşağı</title>
+  <programme start="20261225124500 +0000" stop="20261225130000 +0000" channel="turksatkablo-64">
+    <title lang="tr">Spor</title>
   </programme>
   <programme start="20261225130000 +0000" stop="20261225134500 +0000" channel="turksatkablo-64">
-    <title lang="tr">Radikal Zanaat</title>
+    <title lang="tr">Haber Merkezi</title>
   </programme>
   <programme start="20261225134500 +0000" stop="20261225140000 +0000" channel="turksatkablo-64">
     <title lang="tr">Editör Anlatıyor</title>
   </programme>
-  <programme start="20261225140000 +0000" stop="20261225142000 +0000" channel="turksatkablo-64">
-    <title lang="tr">Haber</title>
+  <programme start="20261225140000 +0000" stop="20261225144500 +0000" channel="turksatkablo-64">
+    <title lang="tr">Haber Merkezi</title>
   </programme>
-  <programme start="20261225142000 +0000" stop="20261225150000 +0000" channel="turksatkablo-64">
-    <title lang="tr">Bayram Sohbeti</title>
+  <programme start="20261225144500 +0000" stop="20261225150000 +0000" channel="turksatkablo-64">
+    <title lang="tr">Spor</title>
   </programme>
-  <programme start="20261225150000 +0000" stop="20261225154000 +0000" channel="turksatkablo-64">
-    <title lang="tr">Bayram Sohbeti</title>
+  <programme start="20261225150000 +0000" stop="20261225153000 +0000" channel="turksatkablo-64">
+    <title lang="tr">Makroskop</title>
   </programme>
-  <programme start="20261225154000 +0000" stop="20261225160000 +0000" channel="turksatkablo-64">
-    <title lang="tr">Tabuta Sığmayanlar</title>
+  <programme start="20261225153000 +0000" stop="20261225160000 +0000" channel="turksatkablo-64">
+    <title lang="tr">Makroskop</title>
   </programme>
-  <programme start="20261225160000 +0000" stop="20261225163000 +0000" channel="turksatkablo-64">
-    <title lang="tr">Haber</title>
-  </programme>
-  <programme start="20261225163000 +0000" stop="20261225170000 +0000" channel="turksatkablo-64">
-    <title lang="tr">Belgesel Kuşağı</title>
+  <programme start="20261225160000 +0000" stop="20261225170000 +0000" channel="turksatkablo-64">
+    <title lang="tr">19. Saat</title>
   </programme>
   <programme start="20261225170000 +0000" stop="20261225173000 +0000" channel="turksatkablo-64">
-    <title lang="tr">Belgesel Kuşağı</title>
+    <title lang="tr">Haber</title>
   </programme>
   <programme start="20261225173000 +0000" stop="20261225180000 +0000" channel="turksatkablo-64">
     <title lang="tr">Olan Biten</title>
@@ -27373,7 +27370,7 @@
     <title lang="tr">Gece Ajansı</title>
   </programme>
   <programme start="20261224210000 +0000" stop="20261225040000 +0000" channel="turksatkablo-66">
-    <title lang="tr">-</title>
+    <title lang="tr">Estetik Dokunuşlar</title>
   </programme>
   <programme start="20261225040000 +0000" stop="20261225054000 +0000" channel="turksatkablo-66">
     <title lang="tr">Sabah Haber</title>
@@ -27471,11 +27468,8 @@
   <programme start="20261225014000 +0000" stop="20261225020000 +0000" channel="turksatkablo-67">
     <title lang="tr">Köy Havası</title>
   </programme>
-  <programme start="20261225020000 +0000" stop="20261225034000 +0000" channel="turksatkablo-67">
+  <programme start="20261225020000 +0000" stop="20261225035500 +0000" channel="turksatkablo-67">
     <title lang="tr">Seksenler</title>
-  </programme>
-  <programme start="20261225034000 +0000" stop="20261225035500 +0000" channel="turksatkablo-67">
-    <title lang="tr">Gönül Misafiri</title>
   </programme>
   <programme start="20261225035500 +0000" stop="20261225040000 +0000" channel="turksatkablo-67">
     <title lang="tr">İstiklal Marşı Çocuk</title>
@@ -27507,13 +27501,10 @@
   <programme start="20261225080000 +0000" stop="20261225091000 +0000" channel="turksatkablo-67">
     <title lang="tr">Evde Konuşuruz</title>
   </programme>
-  <programme start="20261225091000 +0000" stop="20261225092000 +0000" channel="turksatkablo-67">
+  <programme start="20261225091000 +0000" stop="20261225092500 +0000" channel="turksatkablo-67">
     <title lang="tr">Mikrofon Senin</title>
   </programme>
-  <programme start="20261225092000 +0000" stop="20261225093000 +0000" channel="turksatkablo-67">
-    <title lang="tr">Balkan Sözlüğü</title>
-  </programme>
-  <programme start="20261225093000 +0000" stop="20261225100000 +0000" channel="turksatkablo-67">
+  <programme start="20261225092500 +0000" stop="20261225100000 +0000" channel="turksatkablo-67">
     <title lang="tr">Rumeli Saati</title>
   </programme>
   <programme start="20261225100000 +0000" stop="20261225110000 +0000" channel="turksatkablo-67">
@@ -28242,29 +28233,56 @@
   <programme start="20261225014200 +0000" stop="20261225023000 +0000" channel="turksatkablo-79">
     <title lang="tr">Yeşil Yakalılar</title>
   </programme>
-  <programme start="20261225023000 +0000" stop="20261225053000 +0000" channel="turksatkablo-79">
+  <programme start="20261225023000 +0000" stop="20261225031800 +0000" channel="turksatkablo-79">
     <title lang="tr">Hatim</title>
   </programme>
-  <programme start="20261225053000 +0000" stop="20261225080000 +0000" channel="turksatkablo-79">
+  <programme start="20261225031800 +0000" stop="20261225035300 +0000" channel="turksatkablo-79">
+    <title lang="tr">Belgesel</title>
+  </programme>
+  <programme start="20261225035300 +0000" stop="20261225044500 +0000" channel="turksatkablo-79">
+    <title lang="tr">Çizgi Film</title>
+  </programme>
+  <programme start="20261225044500 +0000" stop="20261225053000 +0000" channel="turksatkablo-79">
+    <title lang="tr">Belgesel</title>
+  </programme>
+  <programme start="20261225053000 +0000" stop="20261225070000 +0000" channel="turksatkablo-79">
     <title lang="tr">Bu Sabah</title>
   </programme>
-  <programme start="20261225080000 +0000" stop="20261225100000 +0000" channel="turksatkablo-79">
-    <title lang="tr">Tarım</title>
+  <programme start="20261225070000 +0000" stop="20261225090700 +0000" channel="turksatkablo-79">
+    <title lang="tr">Belgesel</title>
   </programme>
-  <programme start="20261225100000 +0000" stop="20261225123000 +0000" channel="turksatkablo-79">
+  <programme start="20261225090700 +0000" stop="20261225100000 +0000" channel="turksatkablo-79">
+    <title lang="tr">Kıssaların Dilinden</title>
+  </programme>
+  <programme start="20261225100000 +0000" stop="20261225103000 +0000" channel="turksatkablo-79">
     <title lang="tr">Haber</title>
   </programme>
-  <programme start="20261225123000 +0000" stop="20261225160000 +0000" channel="turksatkablo-79">
-    <title lang="tr">Rumeysa Zügül İle Turkuaz</title>
+  <programme start="20261225103000 +0000" stop="20261225110000 +0000" channel="turksatkablo-79">
+    <title lang="tr">Belgesel</title>
   </programme>
-  <programme start="20261225160000 +0000" stop="20261225174500 +0000" channel="turksatkablo-79">
-    <title lang="tr">Kerem İşkan İle Ana Haber</title>
+  <programme start="20261225110000 +0000" stop="20261225124500 +0000" channel="turksatkablo-79">
+    <title lang="tr">Özel Yayın</title>
   </programme>
-  <programme start="20261225174500 +0000" stop="20261225190000 +0000" channel="turksatkablo-79">
+  <programme start="20261225124500 +0000" stop="20261225140000 +0000" channel="turksatkablo-79">
+    <title lang="tr">Gıdamıza Bakalım</title>
+  </programme>
+  <programme start="20261225140000 +0000" stop="20261225141000 +0000" channel="turksatkablo-79">
+    <title lang="tr">Haber 17</title>
+  </programme>
+  <programme start="20261225141000 +0000" stop="20261225160000 +0000" channel="turksatkablo-79">
+    <title lang="tr">Stüdyoda Konuşalım</title>
+  </programme>
+  <programme start="20261225160000 +0000" stop="20261225174000 +0000" channel="turksatkablo-79">
+    <title lang="tr">Ana Haber</title>
+  </programme>
+  <programme start="20261225174000 +0000" stop="20261225190000 +0000" channel="turksatkablo-79">
+    <title lang="tr">Tarım</title>
+  </programme>
+  <programme start="20261225190000 +0000" stop="20261225195700 +0000" channel="turksatkablo-79">
     <title lang="tr">Çalışma Hayatı</title>
   </programme>
-  <programme start="20261225190000 +0000" stop="20261225210000 +0000" channel="turksatkablo-79">
-    <title lang="tr">Tarımın Gücü</title>
+  <programme start="20261225195700 +0000" stop="20261225210000 +0000" channel="turksatkablo-79">
+    <title lang="tr">Belgesel</title>
   </programme>
   <programme start="20261224210000 +0000" stop="20261224215000 +0000" channel="turksatkablo-80">
     <title lang="tr">Ana Haber</title>
@@ -32814,47 +32832,53 @@
   <programme start="20261225031000 +0000" stop="20261225040300 +0000" channel="turksatkablo-147">
     <title lang="tr">Od kuće do kuće</title>
   </programme>
-  <programme start="20261225040300 +0000" stop="20261225070000 +0000" channel="turksatkablo-147">
+  <programme start="20261225040300 +0000" stop="20261225063000 +0000" channel="turksatkablo-147">
     <title lang="tr">Muzički spotovi</title>
   </programme>
-  <programme start="20261225070000 +0000" stop="20261225080000 +0000" channel="turksatkablo-147">
+  <programme start="20261225063000 +0000" stop="20261225075000 +0000" channel="turksatkablo-147">
     <title lang="tr">Lično.</title>
   </programme>
-  <programme start="20261225080000 +0000" stop="20261225083000 +0000" channel="turksatkablo-147">
+  <programme start="20261225075000 +0000" stop="20261225081300 +0000" channel="turksatkablo-147">
     <title lang="tr">Iz Hayatove arhive</title>
   </programme>
-  <programme start="20261225083000 +0000" stop="20261225091500 +0000" channel="turksatkablo-147">
+  <programme start="20261225081300 +0000" stop="20261225085600 +0000" channel="turksatkablo-147">
     <title lang="tr">Arduana show</title>
   </programme>
-  <programme start="20261225091500 +0000" stop="20261225094000 +0000" channel="turksatkablo-147">
+  <programme start="20261225085600 +0000" stop="20261225092200 +0000" channel="turksatkablo-147">
     <title lang="tr">Sevdalinke</title>
   </programme>
-  <programme start="20261225094000 +0000" stop="20261225111000 +0000" channel="turksatkablo-147">
+  <programme start="20261225092200 +0000" stop="20261225105400 +0000" channel="turksatkablo-147">
     <title lang="tr">Dobar dan BiH</title>
   </programme>
-  <programme start="20261225111000 +0000" stop="20261225120000 +0000" channel="turksatkablo-147">
+  <programme start="20261225105400 +0000" stop="20261225121600 +0000" channel="turksatkablo-147">
     <title lang="tr">Holiday market</title>
   </programme>
-  <programme start="20261225120000 +0000" stop="20261225123000 +0000" channel="turksatkablo-147">
+  <programme start="20261225121600 +0000" stop="20261225124400 +0000" channel="turksatkablo-147">
     <title lang="tr">Čuvari tradicije</title>
   </programme>
-  <programme start="20261225123000 +0000" stop="20261225125500 +0000" channel="turksatkablo-147">
+  <programme start="20261225124400 +0000" stop="20261225131000 +0000" channel="turksatkablo-147">
     <title lang="tr">VOA Connect</title>
   </programme>
-  <programme start="20261225125500 +0000" stop="20261225132000 +0000" channel="turksatkablo-147">
+  <programme start="20261225131000 +0000" stop="20261225133500 +0000" channel="turksatkablo-147">
     <title lang="tr">Nepoznata Turska</title>
   </programme>
-  <programme start="20261225132000 +0000" stop="20261225133500 +0000" channel="turksatkablo-147">
+  <programme start="20261225133500 +0000" stop="20261225135000 +0000" channel="turksatkablo-147">
     <title lang="tr">Kratko i slatko by Dolcela</title>
   </programme>
-  <programme start="20261225133500 +0000" stop="20261225140500 +0000" channel="turksatkablo-147">
+  <programme start="20261225135000 +0000" stop="20261225142000 +0000" channel="turksatkablo-147">
     <title lang="tr">Tešanjska hronika</title>
   </programme>
-  <programme start="20261225140500 +0000" stop="20261225150000 +0000" channel="turksatkablo-147">
+  <programme start="20261225142000 +0000" stop="20261225150000 +0000" channel="turksatkablo-147">
     <title lang="tr">Jablanička hronika</title>
   </programme>
-  <programme start="20261225150000 +0000" stop="20261225162000 +0000" channel="turksatkablo-147">
+  <programme start="20261225150000 +0000" stop="20261225153500 +0000" channel="turksatkablo-147">
     <title lang="tr">Dobar dan BiH</title>
+  </programme>
+  <programme start="20261225153500 +0000" stop="20261225161200 +0000" channel="turksatkablo-147">
+    <title lang="tr">Dugo svitanje</title>
+  </programme>
+  <programme start="20261225161200 +0000" stop="20261225162000 +0000" channel="turksatkablo-147">
+    <title lang="tr">Razglednice BiH</title>
   </programme>
   <programme start="20261225162000 +0000" stop="20261225173500 +0000" channel="turksatkablo-147">
     <title lang="tr">Slučajevi X</title>
@@ -33777,7 +33801,10 @@
   <programme start="20261225200000 +0000" stop="20261225220000 +0000" channel="turksatkablo-224">
     <title lang="tr">Süper Lig Analiz</title>
   </programme>
-  <programme start="20261224210000 +0000" stop="20261224213000 +0000" channel="turksatkablo-225">
+  <programme start="20261224210000 +0000" stop="20261224210200 +0000" channel="turksatkablo-225">
+    <title lang="tr">-</title>
+  </programme>
+  <programme start="20261224210200 +0000" stop="20261224213000 +0000" channel="turksatkablo-225">
     <title lang="tr">Biatlon: Dünya Kupası</title>
   </programme>
   <programme start="20261224213000 +0000" stop="20261224220000 +0000" channel="turksatkablo-225">
@@ -34564,49 +34591,49 @@
     <title lang="tr">Euroformula Open</title>
   </programme>
   <programme start="20261224210000 +0000" stop="20261224220000 +0000" channel="turksatkablo-246">
-    <title lang="tr">Biz Bize</title>
+    <title lang="tr">Futbol Zirvesi</title>
   </programme>
-  <programme start="20261224220000 +0000" stop="20261224233000 +0000" channel="turksatkablo-246">
+  <programme start="20261224220000 +0000" stop="20261224231500 +0000" channel="turksatkablo-246">
+    <title lang="tr">Voleybol: Türkiye Kadınlar Ligi</title>
+  </programme>
+  <programme start="20261224231500 +0000" stop="20261225001500 +0000" channel="turksatkablo-246">
+    <title lang="tr">Stüdyo Futbol</title>
+  </programme>
+  <programme start="20261225001500 +0000" stop="20261225014500 +0000" channel="turksatkablo-246">
     <title lang="tr">Basketbol: Euroleague</title>
   </programme>
-  <programme start="20261224233000 +0000" stop="20261224234500 +0000" channel="turksatkablo-246">
-    <title lang="tr">Gece Haberi</title>
+  <programme start="20261225014500 +0000" stop="20261225020000 +0000" channel="turksatkablo-246">
+    <title lang="tr">45 Fenerium Saati</title>
   </programme>
-  <programme start="20261224234500 +0000" stop="20261225011500 +0000" channel="turksatkablo-246">
-    <title lang="tr">Basketbol: Kadınlar Süper Ligi</title>
+  <programme start="20261225020000 +0000" stop="20261225034500 +0000" channel="turksatkablo-246">
+    <title lang="tr">Futbol: U17 Ligi</title>
   </programme>
-  <programme start="20261225011500 +0000" stop="20261225021500 +0000" channel="turksatkablo-246">
-    <title lang="tr">40+</title>
-  </programme>
-  <programme start="20261225021500 +0000" stop="20261225040000 +0000" channel="turksatkablo-246">
-    <title lang="tr">Kadın Futbol Süper Ligi</title>
+  <programme start="20261225034500 +0000" stop="20261225040000 +0000" channel="turksatkablo-246">
+    <title lang="tr">Evladıma Miras Bu Sevda</title>
   </programme>
   <programme start="20261225040000 +0000" stop="20261225050000 +0000" channel="turksatkablo-246">
-    <title lang="tr">Biz Bize</title>
+    <title lang="tr">Futbol Zirvesi</title>
   </programme>
   <programme start="20261225050000 +0000" stop="20261225063000 +0000" channel="turksatkablo-246">
-    <title lang="tr">Basketbol: Euroleague</title>
+    <title lang="tr">Türkiye Sigorta Basketbol Süper Ligi</title>
   </programme>
-  <programme start="20261225063000 +0000" stop="20261225064500 +0000" channel="turksatkablo-246">
-    <title lang="tr">Tarihte Bugün</title>
+  <programme start="20261225063000 +0000" stop="20261225073000 +0000" channel="turksatkablo-246">
+    <title lang="tr">Stüdyo Futbol</title>
   </programme>
-  <programme start="20261225064500 +0000" stop="20261225071500 +0000" channel="turksatkablo-246">
-    <title lang="tr">Yarının Yıldızları</title>
-  </programme>
-  <programme start="20261225071500 +0000" stop="20261225090000 +0000" channel="turksatkablo-246">
-    <title lang="tr">Hazırlık Maçları</title>
-  </programme>
-  <programme start="20261225090000 +0000" stop="20261225091500 +0000" channel="turksatkablo-246">
-    <title lang="tr">Haber</title>
-  </programme>
-  <programme start="20261225091500 +0000" stop="20261225093000 +0000" channel="turksatkablo-246">
-    <title lang="tr">Söz Taraftarda</title>
-  </programme>
-  <programme start="20261225093000 +0000" stop="20261225103000 +0000" channel="turksatkablo-246">
-    <title lang="tr">Maçın Ardından</title>
-  </programme>
-  <programme start="20261225103000 +0000" stop="20261225110000 +0000" channel="turksatkablo-246">
+  <programme start="20261225073000 +0000" stop="20261225074500 +0000" channel="turksatkablo-246">
     <title lang="tr">Evladıma Miras Bu Sevda</title>
+  </programme>
+  <programme start="20261225074500 +0000" stop="20261225080000 +0000" channel="turksatkablo-246">
+    <title lang="tr">Haftaya Bakış</title>
+  </programme>
+  <programme start="20261225080000 +0000" stop="20261225090000 +0000" channel="turksatkablo-246">
+    <title lang="tr">Gündem Özel</title>
+  </programme>
+  <programme start="20261225090000 +0000" stop="20261225100000 +0000" channel="turksatkablo-246">
+    <title lang="tr">Fenerbahçe Günlüğü</title>
+  </programme>
+  <programme start="20261225100000 +0000" stop="20261225110000 +0000" channel="turksatkablo-246">
+    <title lang="tr">Futbol Zirvesi</title>
   </programme>
   <programme start="20261225110000 +0000" stop="20261225111500 +0000" channel="turksatkablo-246">
     <title lang="tr">Haber</title>
@@ -34615,7 +34642,7 @@
     <title lang="tr">45 Fenerium Saati</title>
   </programme>
   <programme start="20261225113000 +0000" stop="20261225130000 +0000" channel="turksatkablo-246">
-    <title lang="tr">Basketbol: Kadınlar Süper Ligi</title>
+    <title lang="tr">Türkiye Sigorta Basketbol Süper Ligi</title>
   </programme>
   <programme start="20261225130000 +0000" stop="20261225131500 +0000" channel="turksatkablo-246">
     <title lang="tr">Haber</title>
@@ -34623,32 +34650,32 @@
   <programme start="20261225131500 +0000" stop="20261225133000 +0000" channel="turksatkablo-246">
     <title lang="tr">Tarihte Bugün</title>
   </programme>
-  <programme start="20261225133000 +0000" stop="20261225150000 +0000" channel="turksatkablo-246">
-    <title lang="tr">Türkiye Sigorta Basketbol Süper Ligi</title>
+  <programme start="20261225133000 +0000" stop="20261225140000 +0000" channel="turksatkablo-246">
+    <title lang="tr">Euroleague Panorama</title>
   </programme>
-  <programme start="20261225150000 +0000" stop="20261225153000 +0000" channel="turksatkablo-246">
-    <title lang="tr">Sportif</title>
+  <programme start="20261225140000 +0000" stop="20261225141500 +0000" channel="turksatkablo-246">
+    <title lang="tr">Haftaya Bakış</title>
   </programme>
-  <programme start="20261225153000 +0000" stop="20261225155500 +0000" channel="turksatkablo-246">
-    <title lang="tr">Yarının Yıldızları</title>
-  </programme>
-  <programme start="20261225155500 +0000" stop="20261225160700 +0000" channel="turksatkablo-246">
-    <title lang="tr">45 Fenerium Saati</title>
+  <programme start="20261225141500 +0000" stop="20261225160700 +0000" channel="turksatkablo-246">
+    <title lang="tr">Kadın Futbol Süper Ligi</title>
   </programme>
   <programme start="20261225160700 +0000" stop="20261225163000 +0000" channel="turksatkablo-246">
     <title lang="tr">Ana Haber</title>
   </programme>
   <programme start="20261225163000 +0000" stop="20261225170000 +0000" channel="turksatkablo-246">
-    <title lang="tr">Sportif</title>
+    <title lang="tr">EuroLeague Analiz</title>
   </programme>
-  <programme start="20261225170000 +0000" stop="20261225190000 +0000" channel="turksatkablo-246">
-    <title lang="tr">Hazırlık Maçları</title>
+  <programme start="20261225170000 +0000" stop="20261225173000 +0000" channel="turksatkablo-246">
+    <title lang="tr">Maç Başlıyor</title>
   </programme>
-  <programme start="20261225190000 +0000" stop="20261225191500 +0000" channel="turksatkablo-246">
-    <title lang="tr">Söz Taraftarda</title>
+  <programme start="20261225173000 +0000" stop="20261225191500 +0000" channel="turksatkablo-246">
+    <title lang="tr">Basketbol: Euroleague Maç Havası</title>
   </programme>
-  <programme start="20261225191500 +0000" stop="20261225204500 +0000" channel="turksatkablo-246">
-    <title lang="tr">Basketbol: Euroleague</title>
+  <programme start="20261225191500 +0000" stop="20261225194500 +0000" channel="turksatkablo-246">
+    <title lang="tr">Maçın Ardından</title>
+  </programme>
+  <programme start="20261225194500 +0000" stop="20261225204500 +0000" channel="turksatkablo-246">
+    <title lang="tr">Futbol Zirvesi</title>
   </programme>
   <programme start="20261225204500 +0000" stop="20261225210000 +0000" channel="turksatkablo-246">
     <title lang="tr">Gece Haberi</title>
@@ -42552,13 +42579,16 @@
   <programme start="20261225190000 +0000" stop="20261226030000 +0000" channel="turksatkablo-892">
     <title lang="tr">OlayTürk</title>
   </programme>
-  <programme start="20261224210000 +0000" stop="20261224234000 +0000" channel="turksatkablo-900">
+  <programme start="20261224210000 +0000" stop="20261224230000 +0000" channel="turksatkablo-900">
     <title lang="tr">-</title>
   </programme>
-  <programme start="20261224234000 +0000" stop="20261225004500 +0000" channel="turksatkablo-900">
+  <programme start="20261224230000 +0000" stop="20261225000500 +0000" channel="turksatkablo-900">
+    <title lang="tr">Lingo Türkiye</title>
+  </programme>
+  <programme start="20261225000500 +0000" stop="20261225004000 +0000" channel="turksatkablo-900">
     <title lang="tr">Seksenler</title>
   </programme>
-  <programme start="20261225004500 +0000" stop="20261225024300 +0000" channel="turksatkablo-900">
+  <programme start="20261225004000 +0000" stop="20261225024300 +0000" channel="turksatkablo-900">
     <title lang="tr">Masumlar Apartmanı</title>
   </programme>
   <programme start="20261225024300 +0000" stop="20261225024500 +0000" channel="turksatkablo-900">
@@ -42571,7 +42601,7 @@
     <title lang="tr">Turgay Başyayla İle Lezzetli Tavsiye</title>
   </programme>
   <programme start="20261225043000 +0000" stop="20261225073000 +0000" channel="turksatkablo-900">
-    <title lang="tr">Yerli Dizi</title>
+    <title lang="tr">Güneşli Günler</title>
   </programme>
   <programme start="20261225073000 +0000" stop="20261225101500 +0000" channel="turksatkablo-900">
     <title lang="tr">Alişan İle Hayata Gülümse</title>
@@ -42663,11 +42693,11 @@
   <programme start="20261225160000 +0000" stop="20261225170000 +0000" channel="turksatkablo-902">
     <title lang="tr">ATV Ana Haber Bülteni</title>
   </programme>
-  <programme start="20261225170000 +0000" stop="20261225202000 +0000" channel="turksatkablo-902">
-    <title lang="tr">Sinema</title>
+  <programme start="20261225170000 +0000" stop="20261225192000 +0000" channel="turksatkablo-902">
+    <title lang="tr">Evde Tek Başına</title>
   </programme>
-  <programme start="20261225202000 +0000" stop="20261225232000 +0000" channel="turksatkablo-902">
-    <title lang="tr">Yerli Dizi</title>
+  <programme start="20261225192000 +0000" stop="20261225223000 +0000" channel="turksatkablo-902">
+    <title lang="tr">Altı Üstü Istanbul</title>
   </programme>
   <programme start="20261224210000 +0000" stop="20261224211500 +0000" channel="turksatkablo-905">
     <title lang="tr">-</title>
@@ -42771,16 +42801,19 @@
   <programme start="20261225160000 +0000" stop="20261225170000 +0000" channel="turksatkablo-908">
     <title lang="tr">Kanal D Ana Haber</title>
   </programme>
-  <programme start="20261225170000 +0000" stop="20261226000000 +0000" channel="turksatkablo-908">
+  <programme start="20261225170000 +0000" stop="20261225201500 +0000" channel="turksatkablo-908">
     <title lang="tr">Beyaz'la Joker</title>
   </programme>
-  <programme start="20261224210000 +0000" stop="20261224224500 +0000" channel="turksatkablo-909">
+  <programme start="20261225201500 +0000" stop="20261225230000 +0000" channel="turksatkablo-908">
+    <title lang="tr">Daha 17</title>
+  </programme>
+  <programme start="20261224210000 +0000" stop="20261224220000 +0000" channel="turksatkablo-909">
     <title lang="tr">-</title>
   </programme>
-  <programme start="20261224224500 +0000" stop="20261224234500 +0000" channel="turksatkablo-909">
+  <programme start="20261224220000 +0000" stop="20261224231500 +0000" channel="turksatkablo-909">
     <title lang="tr">Ali İhsan Varol İle Kumbara</title>
   </programme>
-  <programme start="20261224234500 +0000" stop="20261225011500 +0000" channel="turksatkablo-909">
+  <programme start="20261224231500 +0000" stop="20261225011500 +0000" channel="turksatkablo-909">
     <title lang="tr">Yasak Elma</title>
   </programme>
   <programme start="20261225011500 +0000" stop="20261225030000 +0000" channel="turksatkablo-909">
@@ -42801,19 +42834,19 @@
   <programme start="20261225094500 +0000" stop="20261225120000 +0000" channel="turksatkablo-909">
     <title lang="tr">Yasak Elma</title>
   </programme>
-  <programme start="20261225120000 +0000" stop="20261225143000 +0000" channel="turksatkablo-909">
+  <programme start="20261225120000 +0000" stop="20261225144500 +0000" channel="turksatkablo-909">
     <title lang="tr">Ömür Usta</title>
   </programme>
-  <programme start="20261225143000 +0000" stop="20261225160000 +0000" channel="turksatkablo-909">
+  <programme start="20261225144500 +0000" stop="20261225160000 +0000" channel="turksatkablo-909">
     <title lang="tr">Ali İhsan Varol İle Kumbara</title>
   </programme>
   <programme start="20261225160000 +0000" stop="20261225170000 +0000" channel="turksatkablo-909">
     <title lang="tr">Ozan Gündoğdu İle Now Ana Haber</title>
   </programme>
-  <programme start="20261225170000 +0000" stop="20261225194500 +0000" channel="turksatkablo-909">
-    <title lang="tr">Ömür Usta</title>
+  <programme start="20261225170000 +0000" stop="20261225200000 +0000" channel="turksatkablo-909">
+    <title lang="tr">Yol Ayrımı</title>
   </programme>
-  <programme start="20261225194500 +0000" stop="20261225224500 +0000" channel="turksatkablo-909">
+  <programme start="20261225200000 +0000" stop="20261225230000 +0000" channel="turksatkablo-909">
     <title lang="tr">Yeraltı</title>
   </programme>
   <programme start="20261224210000 +0000" stop="20261224230000 +0000" channel="turksatkablo-910">
@@ -44802,13 +44835,16 @@
   <programme start="20261225210000 +0000" stop="20261225211500 +0000" channel="turksatkablo-22">
     <title lang="tr">-</title>
   </programme>
-  <programme start="20261225211500 +0000" stop="20261225235000 +0000" channel="turksatkablo-22">
-    <title lang="tr">Yerli Dizi</title>
+  <programme start="20261225211500 +0000" stop="20261225231500 +0000" channel="turksatkablo-22">
+    <title lang="tr">Güneşli Günler</title>
   </programme>
-  <programme start="20261225235000 +0000" stop="20261226003000 +0000" channel="turksatkablo-22">
+  <programme start="20261225231500 +0000" stop="20261226003500 +0000" channel="turksatkablo-22">
+    <title lang="tr">Hipnotik</title>
+  </programme>
+  <programme start="20261226003500 +0000" stop="20261226011000 +0000" channel="turksatkablo-22">
     <title lang="tr">Seksenler</title>
   </programme>
-  <programme start="20261226003000 +0000" stop="20261226030800 +0000" channel="turksatkablo-22">
+  <programme start="20261226011000 +0000" stop="20261226030800 +0000" channel="turksatkablo-22">
     <title lang="tr">Masumlar Apartmanı</title>
   </programme>
   <programme start="20261226030800 +0000" stop="20261226031000 +0000" channel="turksatkablo-22">
@@ -44838,26 +44874,29 @@
   <programme start="20261226170000 +0000" stop="20261226211500 +0000" channel="turksatkablo-22">
     <title lang="tr">Gönül Dağı</title>
   </programme>
-  <programme start="20261225210000 +0000" stop="20261225232000 +0000" channel="turksatkablo-23">
+  <programme start="20261225210000 +0000" stop="20261225223000 +0000" channel="turksatkablo-23">
     <title lang="tr">-</title>
   </programme>
-  <programme start="20261225232000 +0000" stop="20261226020000 +0000" channel="turksatkablo-23">
+  <programme start="20261225223000 +0000" stop="20261226000000 +0000" channel="turksatkablo-23">
+    <title lang="tr">Güvenlik</title>
+  </programme>
+  <programme start="20261226000000 +0000" stop="20261226023000 +0000" channel="turksatkablo-23">
     <title lang="tr">Bir Gece Masalı</title>
   </programme>
-  <programme start="20261226020000 +0000" stop="20261226043000 +0000" channel="turksatkablo-23">
+  <programme start="20261226023000 +0000" stop="20261226043000 +0000" channel="turksatkablo-23">
     <title lang="tr">Hercai</title>
   </programme>
   <programme start="20261226043000 +0000" stop="20261226070000 +0000" channel="turksatkablo-23">
     <title lang="tr">ATV'de Hafta Sonu</title>
   </programme>
-  <programme start="20261226070000 +0000" stop="20261226100000 +0000" channel="turksatkablo-23">
-    <title lang="tr">Yerli Dizi</title>
+  <programme start="20261226070000 +0000" stop="20261226090000 +0000" channel="turksatkablo-23">
+    <title lang="tr">Evde Tek Başına</title>
   </programme>
-  <programme start="20261226100000 +0000" stop="20261226130000 +0000" channel="turksatkablo-23">
-    <title lang="tr">Yerli Dizi</title>
+  <programme start="20261226090000 +0000" stop="20261226123000 +0000" channel="turksatkablo-23">
+    <title lang="tr">Güneşin Doğduğu Yer</title>
   </programme>
-  <programme start="20261226130000 +0000" stop="20261226160000 +0000" channel="turksatkablo-23">
-    <title lang="tr">Yerli Dizi</title>
+  <programme start="20261226123000 +0000" stop="20261226160000 +0000" channel="turksatkablo-23">
+    <title lang="tr">Altı Üstü Istanbul</title>
   </programme>
   <programme start="20261226160000 +0000" stop="20261226170000 +0000" channel="turksatkablo-23">
     <title lang="tr">ATV Ana Haber Bülteni</title>
@@ -44898,14 +44937,14 @@
   <programme start="20261226204500 +0000" stop="20261226224500 +0000" channel="turksatkablo-24">
     <title lang="tr">Kirli Para</title>
   </programme>
-  <programme start="20261225210000 +0000" stop="20261226000000 +0000" channel="turksatkablo-25">
+  <programme start="20261225210000 +0000" stop="20261225230000 +0000" channel="turksatkablo-25">
     <title lang="tr">-</title>
   </programme>
-  <programme start="20261226000000 +0000" stop="20261226020000 +0000" channel="turksatkablo-25">
-    <title lang="tr">Karakuyu</title>
-  </programme>
-  <programme start="20261226020000 +0000" stop="20261226040000 +0000" channel="turksatkablo-25">
+  <programme start="20261225230000 +0000" stop="20261226010000 +0000" channel="turksatkablo-25">
     <title lang="tr">Gelinim Mutfakta</title>
+  </programme>
+  <programme start="20261226010000 +0000" stop="20261226040000 +0000" channel="turksatkablo-25">
+    <title lang="tr">Üç Kız Kardeş</title>
   </programme>
   <programme start="20261226040000 +0000" stop="20261226053000 +0000" channel="turksatkablo-25">
     <title lang="tr">Küçük Ağa</title>
@@ -44916,13 +44955,19 @@
   <programme start="20261226064500 +0000" stop="20261226100000 +0000" channel="turksatkablo-25">
     <title lang="tr">Magazin D Cumartesi</title>
   </programme>
-  <programme start="20261226100000 +0000" stop="20261226160000 +0000" channel="turksatkablo-25">
+  <programme start="20261226100000 +0000" stop="20261226110000 +0000" channel="turksatkablo-25">
     <title lang="tr">Arda'nın Mutfağı</title>
+  </programme>
+  <programme start="20261226110000 +0000" stop="20261226130000 +0000" channel="turksatkablo-25">
+    <title lang="tr">Uzak Şehir</title>
+  </programme>
+  <programme start="20261226130000 +0000" stop="20261226160000 +0000" channel="turksatkablo-25">
+    <title lang="tr">Karakuyu</title>
   </programme>
   <programme start="20261226160000 +0000" stop="20261226170000 +0000" channel="turksatkablo-25">
     <title lang="tr">Kanal D Haber Hafta Sonu</title>
   </programme>
-  <programme start="20261226170000 +0000" stop="20261226234500 +0000" channel="turksatkablo-25">
+  <programme start="20261226170000 +0000" stop="20261226211500 +0000" channel="turksatkablo-25">
     <title lang="tr">Güller Ve Günahlar</title>
   </programme>
   <programme start="20261225210000 +0000" stop="20261225213000 +0000" channel="turksatkablo-26">
@@ -45012,13 +45057,13 @@
   <programme start="20261226203000 +0000" stop="20261226213000 +0000" channel="turksatkablo-27">
     <title lang="tr">Durmuşun Rotası</title>
   </programme>
-  <programme start="20261225210000 +0000" stop="20261225224500 +0000" channel="turksatkablo-28">
+  <programme start="20261225210000 +0000" stop="20261225230000 +0000" channel="turksatkablo-28">
     <title lang="tr">-</title>
   </programme>
-  <programme start="20261225224500 +0000" stop="20261225234500 +0000" channel="turksatkablo-28">
+  <programme start="20261225230000 +0000" stop="20261226004000 +0000" channel="turksatkablo-28">
     <title lang="tr">Ali İhsan Varol İle Kumbara</title>
   </programme>
-  <programme start="20261225234500 +0000" stop="20261226011500 +0000" channel="turksatkablo-28">
+  <programme start="20261226004000 +0000" stop="20261226011500 +0000" channel="turksatkablo-28">
     <title lang="tr">Yasak Elma</title>
   </programme>
   <programme start="20261226011500 +0000" stop="20261226030000 +0000" channel="turksatkablo-28">
@@ -49110,17 +49155,20 @@
   <programme start="20261225210000 +0000" stop="20261225220000 +0000" channel="turksatkablo-64">
     <title lang="tr">Günün Ardından</title>
   </programme>
-  <programme start="20261225220000 +0000" stop="20261225234000 +0000" channel="turksatkablo-64">
+  <programme start="20261225220000 +0000" stop="20261225224000 +0000" channel="turksatkablo-64">
+    <title lang="tr">Makroskop</title>
+  </programme>
+  <programme start="20261225224000 +0000" stop="20261225230000 +0000" channel="turksatkablo-64">
+    <title lang="tr">Belgesel Kuşağı</title>
+  </programme>
+  <programme start="20261225230000 +0000" stop="20261226002000 +0000" channel="turksatkablo-64">
     <title lang="tr">Olan Biten</title>
   </programme>
-  <programme start="20261225234000 +0000" stop="20261226000000 +0000" channel="turksatkablo-64">
+  <programme start="20261226002000 +0000" stop="20261226003000 +0000" channel="turksatkablo-64">
     <title lang="tr">Belgesel Kuşağı</title>
   </programme>
-  <programme start="20261226000000 +0000" stop="20261226011500 +0000" channel="turksatkablo-64">
+  <programme start="20261226003000 +0000" stop="20261226020000 +0000" channel="turksatkablo-64">
     <title lang="tr">Başkent</title>
-  </programme>
-  <programme start="20261226011500 +0000" stop="20261226020000 +0000" channel="turksatkablo-64">
-    <title lang="tr">Belgesel Kuşağı</title>
   </programme>
   <programme start="20261226020000 +0000" stop="20261226040000 +0000" channel="turksatkablo-64">
     <title lang="tr">Kur'an'ın İzinde</title>
@@ -50055,13 +50103,19 @@
   <programme start="20261226200000 +0000" stop="20261227033000 +0000" channel="turksatkablo-78">
     <title lang="tr">Alkin Lakin</title>
   </programme>
-  <programme start="20261225210000 +0000" stop="20261225230000 +0000" channel="turksatkablo-79">
+  <programme start="20261225210000 +0000" stop="20261225222300 +0000" channel="turksatkablo-79">
     <title lang="tr">Gece Haberleri</title>
   </programme>
-  <programme start="20261225230000 +0000" stop="20261226003000 +0000" channel="turksatkablo-79">
-    <title lang="tr">Rumeysa Zügül İle Turkuaz</title>
+  <programme start="20261225222300 +0000" stop="20261225233800 +0000" channel="turksatkablo-79">
+    <title lang="tr">Tarım</title>
   </programme>
-  <programme start="20261226003000 +0000" stop="20261226023000 +0000" channel="turksatkablo-79">
+  <programme start="20261225233800 +0000" stop="20261226005400 +0000" channel="turksatkablo-79">
+    <title lang="tr">Belgesel</title>
+  </programme>
+  <programme start="20261226005400 +0000" stop="20261226015400 +0000" channel="turksatkablo-79">
+    <title lang="tr">Konya Okulu</title>
+  </programme>
+  <programme start="20261226015400 +0000" stop="20261226023000 +0000" channel="turksatkablo-79">
     <title lang="tr">Belgesel</title>
   </programme>
   <programme start="20261226023000 +0000" stop="20261226031600 +0000" channel="turksatkablo-79">
@@ -53985,124 +54039,145 @@
   <programme start="20261226023000 +0000" stop="20261226030000 +0000" channel="turksatkablo-143">
     <title lang="tr">Rassemblance</title>
   </programme>
-  <programme start="20261226030000 +0000" stop="20261226040000 +0000" channel="turksatkablo-143">
+  <programme start="20261226030000 +0000" stop="20261226033100 +0000" channel="turksatkablo-143">
     <title lang="tr">Le 23h info</title>
   </programme>
-  <programme start="20261226040000 +0000" stop="20261226043100 +0000" channel="turksatkablo-143">
+  <programme start="20261226033100 +0000" stop="20261226035900 +0000" channel="turksatkablo-143">
+    <title lang="tr">Château !</title>
+  </programme>
+  <programme start="20261226035900 +0000" stop="20261226042100 +0000" channel="turksatkablo-143">
     <title lang="tr">Un si grand soleil</title>
   </programme>
-  <programme start="20261226043100 +0000" stop="20261226050100 +0000" channel="turksatkablo-143">
+  <programme start="20261226042100 +0000" stop="20261226042700 +0000" channel="turksatkablo-143">
+    <title lang="tr">Appelle-moi poésie</title>
+  </programme>
+  <programme start="20261226042700 +0000" stop="20261226043200 +0000" channel="turksatkablo-143">
+    <title lang="tr">Appelle-moi poésie</title>
+  </programme>
+  <programme start="20261226043200 +0000" stop="20261226050100 +0000" channel="turksatkablo-143">
     <title lang="tr">Les Maternelles d'Afrique</title>
   </programme>
-  <programme start="20261226050100 +0000" stop="20261226055500 +0000" channel="turksatkablo-143">
+  <programme start="20261226050100 +0000" stop="20261226055400 +0000" channel="turksatkablo-143">
     <title lang="tr">L'ADNe, une révolution dans les eaux du Gabon</title>
   </programme>
-  <programme start="20261226055500 +0000" stop="20261226062700 +0000" channel="turksatkablo-143">
+  <programme start="20261226055400 +0000" stop="20261226062600 +0000" channel="turksatkablo-143">
     <title lang="tr">Un château en cadeau</title>
   </programme>
-  <programme start="20261226062700 +0000" stop="20261226080000 +0000" channel="turksatkablo-143">
+  <programme start="20261226062600 +0000" stop="20261226080000 +0000" channel="turksatkablo-143">
     <title lang="tr">Bécassine !</title>
   </programme>
-  <programme start="20261226080000 +0000" stop="20261226082600 +0000" channel="turksatkablo-143">
+  <programme start="20261226080000 +0000" stop="20261226082800 +0000" channel="turksatkablo-143">
     <title lang="tr">Le téléjournal</title>
   </programme>
-  <programme start="20261226082600 +0000" stop="20261226082900 +0000" channel="turksatkablo-143">
+  <programme start="20261226082800 +0000" stop="20261226083200 +0000" channel="turksatkablo-143">
     <title lang="tr">Histoires et leçons</title>
   </programme>
-  <programme start="20261226082900 +0000" stop="20261226083400 +0000" channel="turksatkablo-143">
+  <programme start="20261226083200 +0000" stop="20261226083700 +0000" channel="turksatkablo-143">
     <title lang="tr">Max et Lapin</title>
   </programme>
-  <programme start="20261226083400 +0000" stop="20261226084100 +0000" channel="turksatkablo-143">
+  <programme start="20261226083700 +0000" stop="20261226084400 +0000" channel="turksatkablo-143">
     <title lang="tr">Pompon Ours</title>
   </programme>
-  <programme start="20261226084100 +0000" stop="20261226084800 +0000" channel="turksatkablo-143">
+  <programme start="20261226084400 +0000" stop="20261226085100 +0000" channel="turksatkablo-143">
     <title lang="tr">Les nouvelles aventures de Kaeloo</title>
   </programme>
-  <programme start="20261226084800 +0000" stop="20261226085300 +0000" channel="turksatkablo-143">
+  <programme start="20261226085100 +0000" stop="20261226085600 +0000" channel="turksatkablo-143">
     <title lang="tr">Dessine les animaux avec Koumi</title>
   </programme>
-  <programme start="20261226085300 +0000" stop="20261226085500 +0000" channel="turksatkablo-143">
+  <programme start="20261226085600 +0000" stop="20261226085800 +0000" channel="turksatkablo-143">
     <title lang="tr">Les Jeux de La Fontaine</title>
   </programme>
-  <programme start="20261226085500 +0000" stop="20261226085900 +0000" channel="turksatkablo-143">
+  <programme start="20261226085800 +0000" stop="20261226090200 +0000" channel="turksatkablo-143">
     <title lang="tr">Jad et ses soeurs</title>
   </programme>
-  <programme start="20261226085900 +0000" stop="20261226092100 +0000" channel="turksatkablo-143">
+  <programme start="20261226090200 +0000" stop="20261226092400 +0000" channel="turksatkablo-143">
     <title lang="tr">Belfort &amp; Lupin</title>
   </programme>
-  <programme start="20261226092100 +0000" stop="20261226092800 +0000" channel="turksatkablo-143">
+  <programme start="20261226092400 +0000" stop="20261226093100 +0000" channel="turksatkablo-143">
     <title lang="tr">La bande de Coccoloba</title>
   </programme>
-  <programme start="20261226092800 +0000" stop="20261226093900 +0000" channel="turksatkablo-143">
+  <programme start="20261226093100 +0000" stop="20261226094200 +0000" channel="turksatkablo-143">
     <title lang="tr">Compostman et moi</title>
   </programme>
-  <programme start="20261226093900 +0000" stop="20261226095000 +0000" channel="turksatkablo-143">
+  <programme start="20261226094200 +0000" stop="20261226095300 +0000" channel="turksatkablo-143">
     <title lang="tr">Copains Perdus</title>
   </programme>
-  <programme start="20261226095000 +0000" stop="20261226100400 +0000" channel="turksatkablo-143">
+  <programme start="20261226095300 +0000" stop="20261226100400 +0000" channel="turksatkablo-143">
     <title lang="tr">Copains Perdus</title>
   </programme>
-  <programme start="20261226100400 +0000" stop="20261226100900 +0000" channel="turksatkablo-143">
+  <programme start="20261226100400 +0000" stop="20261226100800 +0000" channel="turksatkablo-143">
     <title lang="tr">1001 Mondes antiques</title>
   </programme>
-  <programme start="20261226100900 +0000" stop="20261226101600 +0000" channel="turksatkablo-143">
+  <programme start="20261226100800 +0000" stop="20261226101300 +0000" channel="turksatkablo-143">
     <title lang="tr">1001 Mondes antiques</title>
   </programme>
-  <programme start="20261226101600 +0000" stop="20261226102900 +0000" channel="turksatkablo-143">
+  <programme start="20261226101300 +0000" stop="20261226102500 +0000" channel="turksatkablo-143">
     <title lang="tr">Mission info</title>
   </programme>
-  <programme start="20261226102900 +0000" stop="20261226113400 +0000" channel="turksatkablo-143">
-    <title lang="tr">C'est archivé près de chez vous : le grand quiz</title>
-  </programme>
-  <programme start="20261226113400 +0000" stop="20261226123000 +0000" channel="turksatkablo-143">
+  <programme start="20261226102500 +0000" stop="20261226112000 +0000" channel="turksatkablo-143">
     <title lang="tr">Le grand ménage des fêtes</title>
   </programme>
-  <programme start="20261226123000 +0000" stop="20261226130200 +0000" channel="turksatkablo-143">
+  <programme start="20261226112000 +0000" stop="20261226113300 +0000" channel="turksatkablo-143">
+    <title lang="tr">Château !</title>
+  </programme>
+  <programme start="20261226113300 +0000" stop="20261226120100 +0000" channel="turksatkablo-143">
+    <title lang="tr">Objectif Monde : l'hebdo</title>
+  </programme>
+  <programme start="20261226120100 +0000" stop="20261226122600 +0000" channel="turksatkablo-143">
+    <title lang="tr">Fête au village</title>
+  </programme>
+  <programme start="20261226122600 +0000" stop="20261226123000 +0000" channel="turksatkablo-143">
+    <title lang="tr">Un pays, un livre</title>
+  </programme>
+  <programme start="20261226123000 +0000" stop="20261226130000 +0000" channel="turksatkablo-143">
     <title lang="tr">Le journal de la RTBF</title>
   </programme>
-  <programme start="20261226130200 +0000" stop="20261226145800 +0000" channel="turksatkablo-143">
+  <programme start="20261226130000 +0000" stop="20261226145500 +0000" channel="turksatkablo-143">
     <title lang="tr">Rendez-vous en terre inconnue</title>
   </programme>
-  <programme start="20261226145800 +0000" stop="20261226153300 +0000" channel="turksatkablo-143">
+  <programme start="20261226145500 +0000" stop="20261226152800 +0000" channel="turksatkablo-143">
     <title lang="tr">Le meilleur dessert de Noël</title>
   </programme>
-  <programme start="20261226153300 +0000" stop="20261226160700 +0000" channel="turksatkablo-143">
+  <programme start="20261226152800 +0000" stop="20261226160300 +0000" channel="turksatkablo-143">
     <title lang="tr">Questions pour un champion</title>
   </programme>
-  <programme start="20261226160700 +0000" stop="20261226170000 +0000" channel="turksatkablo-143">
+  <programme start="20261226160300 +0000" stop="20261226165600 +0000" channel="turksatkablo-143">
     <title lang="tr">L'ADNe, une révolution dans les eaux du Gabon</title>
+  </programme>
+  <programme start="20261226165600 +0000" stop="20261226170000 +0000" channel="turksatkablo-143">
+    <title lang="tr">Merci Professeur</title>
   </programme>
   <programme start="20261226170000 +0000" stop="20261226172200 +0000" channel="turksatkablo-143">
     <title lang="tr">64' Actu</title>
   </programme>
-  <programme start="20261226172200 +0000" stop="20261226172600 +0000" channel="turksatkablo-143">
-    <title lang="tr">Terriennes</title>
+  <programme start="20261226172200 +0000" stop="20261226172500 +0000" channel="turksatkablo-143">
+    <title lang="tr">Météo</title>
   </programme>
-  <programme start="20261226172600 +0000" stop="20261226175400 +0000" channel="turksatkablo-143">
+  <programme start="20261226172500 +0000" stop="20261226175300 +0000" channel="turksatkablo-143">
     <title lang="tr">A vrai dire</title>
   </programme>
-  <programme start="20261226175400 +0000" stop="20261226180200 +0000" channel="turksatkablo-143">
+  <programme start="20261226175300 +0000" stop="20261226180100 +0000" channel="turksatkablo-143">
     <title lang="tr">L'invité</title>
   </programme>
-  <programme start="20261226180200 +0000" stop="20261226183100 +0000" channel="turksatkablo-143">
+  <programme start="20261226180100 +0000" stop="20261226183100 +0000" channel="turksatkablo-143">
     <title lang="tr">Passage secret</title>
   </programme>
   <programme start="20261226183100 +0000" stop="20261226190000 +0000" channel="turksatkablo-143">
     <title lang="tr">Rassemblance</title>
   </programme>
-  <programme start="20261226190000 +0000" stop="20261226192600 +0000" channel="turksatkablo-143">
+  <programme start="20261226190000 +0000" stop="20261226192700 +0000" channel="turksatkablo-143">
     <title lang="tr">Le Journal de la RTS</title>
   </programme>
-  <programme start="20261226192600 +0000" stop="20261226193000 +0000" channel="turksatkablo-143">
+  <programme start="20261226192700 +0000" stop="20261226193000 +0000" channel="turksatkablo-143">
     <title lang="tr">Merci Professeur</title>
   </programme>
-  <programme start="20261226193000 +0000" stop="20261226195700 +0000" channel="turksatkablo-143">
+  <programme start="20261226193000 +0000" stop="20261226195600 +0000" channel="turksatkablo-143">
     <title lang="tr">Le Journal de France 2</title>
   </programme>
-  <programme start="20261226195700 +0000" stop="20261226200000 +0000" channel="turksatkablo-143">
+  <programme start="20261226195600 +0000" stop="20261226195900 +0000" channel="turksatkablo-143">
     <title lang="tr">Météo</title>
   </programme>
-  <programme start="20261226200000 +0000" stop="20261226221200 +0000" channel="turksatkablo-143">
+  <programme start="20261226195900 +0000" stop="20261226221200 +0000" channel="turksatkablo-143">
     <title lang="tr">100 % logique : la réponse est sous vos yeux</title>
   </programme>
   <programme start="20261225210000 +0000" stop="20261225214500 +0000" channel="turksatkablo-144">
@@ -56130,7 +56205,10 @@
   <programme start="20261226160500 +0000" stop="20261226180500 +0000" channel="turksatkablo-243">
     <title lang="tr">FA Women's Super League</title>
   </programme>
-  <programme start="20261226180500 +0000" stop="20261226214000 +0000" channel="turksatkablo-243">
+  <programme start="20261226180500 +0000" stop="20261226183500 +0000" channel="turksatkablo-243">
+    <title lang="tr">Cricket</title>
+  </programme>
+  <programme start="20261226183500 +0000" stop="20261226221000 +0000" channel="turksatkablo-243">
     <title lang="tr">Softball: Women's World Cup</title>
   </programme>
   <programme start="20261225210000 +0000" stop="20261225211500 +0000" channel="turksatkablo-244">
@@ -56217,26 +56295,35 @@
   <programme start="20261226190000 +0000" stop="20261227030000 +0000" channel="turksatkablo-245">
     <title lang="tr">EHF Şampiyonlar Ligi</title>
   </programme>
-  <programme start="20261225210000 +0000" stop="20261225224500 +0000" channel="turksatkablo-246">
-    <title lang="tr">Hazırlık Maçları</title>
+  <programme start="20261225210000 +0000" stop="20261225223000 +0000" channel="turksatkablo-246">
+    <title lang="tr">Kadınlar Basketbol Türkiye Kupası</title>
   </programme>
-  <programme start="20261225224500 +0000" stop="20261225231500 +0000" channel="turksatkablo-246">
-    <title lang="tr">Sportif</title>
+  <programme start="20261225223000 +0000" stop="20261225230000 +0000" channel="turksatkablo-246">
+    <title lang="tr">Maçın Ardından</title>
   </programme>
-  <programme start="20261225231500 +0000" stop="20261225234500 +0000" channel="turksatkablo-246">
-    <title lang="tr">Mercek Altı</title>
+  <programme start="20261225230000 +0000" stop="20261226000000 +0000" channel="turksatkablo-246">
+    <title lang="tr">Gündem Özel</title>
   </programme>
-  <programme start="20261225234500 +0000" stop="20261226000000 +0000" channel="turksatkablo-246">
+  <programme start="20261226000000 +0000" stop="20261226001500 +0000" channel="turksatkablo-246">
     <title lang="tr">Gece Haberi</title>
   </programme>
-  <programme start="20261226000000 +0000" stop="20261226011500 +0000" channel="turksatkablo-246">
-    <title lang="tr">Basketbol: Kadınlar Süper Ligi</title>
+  <programme start="20261226001500 +0000" stop="20261226011500 +0000" channel="turksatkablo-246">
+    <title lang="tr">Stüdyo Futbol</title>
   </programme>
-  <programme start="20261226011500 +0000" stop="20261226020000 +0000" channel="turksatkablo-246">
-    <title lang="tr">Tarih Ve Fenerbahçe</title>
+  <programme start="20261226011500 +0000" stop="20261226023000 +0000" channel="turksatkablo-246">
+    <title lang="tr">Voleybol: Efeler Ligi</title>
   </programme>
-  <programme start="20261226020000 +0000" stop="20261226063000 +0000" channel="turksatkablo-246">
-    <title lang="tr">Türkiye Sigorta Basketbol Süper Ligi</title>
+  <programme start="20261226023000 +0000" stop="20261226030000 +0000" channel="turksatkablo-246">
+    <title lang="tr">Euroleague Panorama</title>
+  </programme>
+  <programme start="20261226030000 +0000" stop="20261226043000 +0000" channel="turksatkablo-246">
+    <title lang="tr">Basketbol: Euroleague</title>
+  </programme>
+  <programme start="20261226043000 +0000" stop="20261226050000 +0000" channel="turksatkablo-246">
+    <title lang="tr">EuroLeague Analiz</title>
+  </programme>
+  <programme start="20261226050000 +0000" stop="20261226063000 +0000" channel="turksatkablo-246">
+    <title lang="tr">Kadınlar Basketbol Türkiye Kupası</title>
   </programme>
   <programme start="20261226063000 +0000" stop="20261226064000 +0000" channel="turksatkablo-246">
     <title lang="tr">Tarihte Bugün</title>
@@ -64302,13 +64389,16 @@
   <programme start="20261225210000 +0000" stop="20261225211500 +0000" channel="turksatkablo-900">
     <title lang="tr">-</title>
   </programme>
-  <programme start="20261225211500 +0000" stop="20261225235000 +0000" channel="turksatkablo-900">
-    <title lang="tr">Yerli Dizi</title>
+  <programme start="20261225211500 +0000" stop="20261225231500 +0000" channel="turksatkablo-900">
+    <title lang="tr">Güneşli Günler</title>
   </programme>
-  <programme start="20261225235000 +0000" stop="20261226003000 +0000" channel="turksatkablo-900">
+  <programme start="20261225231500 +0000" stop="20261226003500 +0000" channel="turksatkablo-900">
+    <title lang="tr">Hipnotik</title>
+  </programme>
+  <programme start="20261226003500 +0000" stop="20261226011000 +0000" channel="turksatkablo-900">
     <title lang="tr">Seksenler</title>
   </programme>
-  <programme start="20261226003000 +0000" stop="20261226030800 +0000" channel="turksatkablo-900">
+  <programme start="20261226011000 +0000" stop="20261226030800 +0000" channel="turksatkablo-900">
     <title lang="tr">Masumlar Apartmanı</title>
   </programme>
   <programme start="20261226030800 +0000" stop="20261226031000 +0000" channel="turksatkablo-900">
@@ -64371,26 +64461,29 @@
   <programme start="20261226204500 +0000" stop="20261226224500 +0000" channel="turksatkablo-901">
     <title lang="tr">Kirli Para</title>
   </programme>
-  <programme start="20261225210000 +0000" stop="20261225232000 +0000" channel="turksatkablo-902">
+  <programme start="20261225210000 +0000" stop="20261225223000 +0000" channel="turksatkablo-902">
     <title lang="tr">-</title>
   </programme>
-  <programme start="20261225232000 +0000" stop="20261226020000 +0000" channel="turksatkablo-902">
+  <programme start="20261225223000 +0000" stop="20261226000000 +0000" channel="turksatkablo-902">
+    <title lang="tr">Güvenlik</title>
+  </programme>
+  <programme start="20261226000000 +0000" stop="20261226023000 +0000" channel="turksatkablo-902">
     <title lang="tr">Bir Gece Masalı</title>
   </programme>
-  <programme start="20261226020000 +0000" stop="20261226043000 +0000" channel="turksatkablo-902">
+  <programme start="20261226023000 +0000" stop="20261226043000 +0000" channel="turksatkablo-902">
     <title lang="tr">Hercai</title>
   </programme>
   <programme start="20261226043000 +0000" stop="20261226070000 +0000" channel="turksatkablo-902">
     <title lang="tr">ATV'de Hafta Sonu</title>
   </programme>
-  <programme start="20261226070000 +0000" stop="20261226100000 +0000" channel="turksatkablo-902">
-    <title lang="tr">Yerli Dizi</title>
+  <programme start="20261226070000 +0000" stop="20261226090000 +0000" channel="turksatkablo-902">
+    <title lang="tr">Evde Tek Başına</title>
   </programme>
-  <programme start="20261226100000 +0000" stop="20261226130000 +0000" channel="turksatkablo-902">
-    <title lang="tr">Yerli Dizi</title>
+  <programme start="20261226090000 +0000" stop="20261226123000 +0000" channel="turksatkablo-902">
+    <title lang="tr">Güneşin Doğduğu Yer</title>
   </programme>
-  <programme start="20261226130000 +0000" stop="20261226160000 +0000" channel="turksatkablo-902">
-    <title lang="tr">Yerli Dizi</title>
+  <programme start="20261226123000 +0000" stop="20261226160000 +0000" channel="turksatkablo-902">
+    <title lang="tr">Altı Üstü Istanbul</title>
   </programme>
   <programme start="20261226160000 +0000" stop="20261226170000 +0000" channel="turksatkablo-902">
     <title lang="tr">ATV Ana Haber Bülteni</title>
@@ -64473,14 +64566,14 @@
   <programme start="20261226170000 +0000" stop="20261226211500 +0000" channel="turksatkablo-907">
     <title lang="tr">MasterChef Türkiye</title>
   </programme>
-  <programme start="20261225210000 +0000" stop="20261226000000 +0000" channel="turksatkablo-908">
+  <programme start="20261225210000 +0000" stop="20261225230000 +0000" channel="turksatkablo-908">
     <title lang="tr">-</title>
   </programme>
-  <programme start="20261226000000 +0000" stop="20261226020000 +0000" channel="turksatkablo-908">
-    <title lang="tr">Karakuyu</title>
-  </programme>
-  <programme start="20261226020000 +0000" stop="20261226040000 +0000" channel="turksatkablo-908">
+  <programme start="20261225230000 +0000" stop="20261226010000 +0000" channel="turksatkablo-908">
     <title lang="tr">Gelinim Mutfakta</title>
+  </programme>
+  <programme start="20261226010000 +0000" stop="20261226040000 +0000" channel="turksatkablo-908">
+    <title lang="tr">Üç Kız Kardeş</title>
   </programme>
   <programme start="20261226040000 +0000" stop="20261226053000 +0000" channel="turksatkablo-908">
     <title lang="tr">Küçük Ağa</title>
@@ -64491,22 +64584,28 @@
   <programme start="20261226064500 +0000" stop="20261226100000 +0000" channel="turksatkablo-908">
     <title lang="tr">Magazin D Cumartesi</title>
   </programme>
-  <programme start="20261226100000 +0000" stop="20261226160000 +0000" channel="turksatkablo-908">
+  <programme start="20261226100000 +0000" stop="20261226110000 +0000" channel="turksatkablo-908">
     <title lang="tr">Arda'nın Mutfağı</title>
+  </programme>
+  <programme start="20261226110000 +0000" stop="20261226130000 +0000" channel="turksatkablo-908">
+    <title lang="tr">Uzak Şehir</title>
+  </programme>
+  <programme start="20261226130000 +0000" stop="20261226160000 +0000" channel="turksatkablo-908">
+    <title lang="tr">Karakuyu</title>
   </programme>
   <programme start="20261226160000 +0000" stop="20261226170000 +0000" channel="turksatkablo-908">
     <title lang="tr">Kanal D Haber Hafta Sonu</title>
   </programme>
-  <programme start="20261226170000 +0000" stop="20261226234500 +0000" channel="turksatkablo-908">
+  <programme start="20261226170000 +0000" stop="20261226211500 +0000" channel="turksatkablo-908">
     <title lang="tr">Güller Ve Günahlar</title>
   </programme>
-  <programme start="20261225210000 +0000" stop="20261225224500 +0000" channel="turksatkablo-909">
+  <programme start="20261225210000 +0000" stop="20261225230000 +0000" channel="turksatkablo-909">
     <title lang="tr">-</title>
   </programme>
-  <programme start="20261225224500 +0000" stop="20261225234500 +0000" channel="turksatkablo-909">
+  <programme start="20261225230000 +0000" stop="20261226004000 +0000" channel="turksatkablo-909">
     <title lang="tr">Ali İhsan Varol İle Kumbara</title>
   </programme>
-  <programme start="20261225234500 +0000" stop="20261226011500 +0000" channel="turksatkablo-909">
+  <programme start="20261226004000 +0000" stop="20261226011500 +0000" channel="turksatkablo-909">
     <title lang="tr">Yasak Elma</title>
   </programme>
   <programme start="20261226011500 +0000" stop="20261226030000 +0000" channel="turksatkablo-909">
