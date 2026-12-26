@@ -1336,13 +1336,10 @@
     <title lang="tr">Nermin'in Enfes Mutfağı</title>
   </programme>
   <programme start="20261226090000 +0000" stop="20261226100000 +0000" channel="turksatkablo-30">
-    <title lang="tr">Geçmişe Yürüyen Adam</title>
+    <title lang="tr">Nermin'in Enfes Mutfağı</title>
   </programme>
-  <programme start="20261226100000 +0000" stop="20261226110000 +0000" channel="turksatkablo-30">
-    <title lang="tr">Beyaz Enerji</title>
-  </programme>
-  <programme start="20261226110000 +0000" stop="20261226120000 +0000" channel="turksatkablo-30">
-    <title lang="tr">Necmi İnce İle Zirvedekiler</title>
+  <programme start="20261226100000 +0000" stop="20261226120000 +0000" channel="turksatkablo-30">
+    <title lang="tr">Yabancı Sinema</title>
   </programme>
   <programme start="20261226120000 +0000" stop="20261226135000 +0000" channel="turksatkablo-30">
     <title lang="tr">Yabancı Sinema</title>
@@ -2122,25 +2119,22 @@
     <title lang="tr">Bizimkiler</title>
   </programme>
   <programme start="20261226070000 +0000" stop="20261226090000 +0000" channel="turksatkablo-41">
-    <title lang="tr">Güldüy Güldüy Show Çocuk</title>
+    <title lang="tr">Canım Annem</title>
   </programme>
   <programme start="20261226090000 +0000" stop="20261226100000 +0000" channel="turksatkablo-41">
-    <title lang="tr">Bir Demet Tiyatro</title>
+    <title lang="tr">Yazgı</title>
   </programme>
-  <programme start="20261226100000 +0000" stop="20261226113000 +0000" channel="turksatkablo-41">
-    <title lang="tr">Oynat Bakalım</title>
-  </programme>
-  <programme start="20261226113000 +0000" stop="20261226134500 +0000" channel="turksatkablo-41">
+  <programme start="20261226100000 +0000" stop="20261226123000 +0000" channel="turksatkablo-41">
     <title lang="tr">Çarkıfelek</title>
   </programme>
-  <programme start="20261226134500 +0000" stop="20261226153000 +0000" channel="turksatkablo-41">
+  <programme start="20261226123000 +0000" stop="20261226153000 +0000" channel="turksatkablo-41">
     <title lang="tr">Cevap Ver Türkiye</title>
   </programme>
-  <programme start="20261226153000 +0000" stop="20261226190000 +0000" channel="turksatkablo-41">
+  <programme start="20261226153000 +0000" stop="20261226170000 +0000" channel="turksatkablo-41">
     <title lang="tr">Bizimkiler</title>
   </programme>
-  <programme start="20261226190000 +0000" stop="20261226211500 +0000" channel="turksatkablo-41">
-    <title lang="tr">Bir Demet Tiyatro</title>
+  <programme start="20261226170000 +0000" stop="20261226213000 +0000" channel="turksatkablo-41">
+    <title lang="tr">Kolpaçino</title>
   </programme>
   <programme start="20261225210000 +0000" stop="20261225213000 +0000" channel="turksatkablo-42">
     <title lang="tr">-</title>
@@ -24051,41 +24045,47 @@
   <programme start="20261227204100 +0000" stop="20261227210000 +0000" channel="turksatkablo-40">
     <title lang="tr">Art Studio</title>
   </programme>
-  <programme start="20261226210000 +0000" stop="20261226211500 +0000" channel="turksatkablo-41">
+  <programme start="20261226210000 +0000" stop="20261226213000 +0000" channel="turksatkablo-41">
     <title lang="tr">-</title>
   </programme>
-  <programme start="20261226211500 +0000" stop="20261227001500 +0000" channel="turksatkablo-41">
+  <programme start="20261226213000 +0000" stop="20261227001500 +0000" channel="turksatkablo-41">
     <title lang="tr">Bizimkiler</title>
   </programme>
   <programme start="20261227001500 +0000" stop="20261227023000 +0000" channel="turksatkablo-41">
-    <title lang="tr">Bir Demet Tiyatro</title>
-  </programme>
-  <programme start="20261227023000 +0000" stop="20261227030000 +0000" channel="turksatkablo-41">
-    <title lang="tr">Buyur Bi De Burdan Bak</title>
-  </programme>
-  <programme start="20261227030000 +0000" stop="20261227043000 +0000" channel="turksatkablo-41">
-    <title lang="tr">Çok Güzel Hareketler Bunlar</title>
-  </programme>
-  <programme start="20261227043000 +0000" stop="20261227090000 +0000" channel="turksatkablo-41">
-    <title lang="tr">Bizimkiler</title>
-  </programme>
-  <programme start="20261227090000 +0000" stop="20261227100000 +0000" channel="turksatkablo-41">
-    <title lang="tr">Balık Dedektifi</title>
-  </programme>
-  <programme start="20261227100000 +0000" stop="20261227113000 +0000" channel="turksatkablo-41">
     <title lang="tr">Oynat Bakalım</title>
   </programme>
-  <programme start="20261227113000 +0000" stop="20261227134500 +0000" channel="turksatkablo-41">
-    <title lang="tr">Çarkıfelek</title>
-  </programme>
-  <programme start="20261227134500 +0000" stop="20261227153000 +0000" channel="turksatkablo-41">
+  <programme start="20261227023000 +0000" stop="20261227043000 +0000" channel="turksatkablo-41">
     <title lang="tr">Cevap Ver Türkiye</title>
   </programme>
-  <programme start="20261227153000 +0000" stop="20261227184500 +0000" channel="turksatkablo-41">
+  <programme start="20261227043000 +0000" stop="20261227063000 +0000" channel="turksatkablo-41">
     <title lang="tr">Bizimkiler</title>
   </programme>
-  <programme start="20261227184500 +0000" stop="20261227211500 +0000" channel="turksatkablo-41">
-    <title lang="tr">Bir Demet Tiyatro</title>
+  <programme start="20261227063000 +0000" stop="20261227093000 +0000" channel="turksatkablo-41">
+    <title lang="tr">Aşk ve İntikam</title>
+  </programme>
+  <programme start="20261227093000 +0000" stop="20261227103000 +0000" channel="turksatkablo-41">
+    <title lang="tr">Balık Dedektifi</title>
+  </programme>
+  <programme start="20261227103000 +0000" stop="20261227113000 +0000" channel="turksatkablo-41">
+    <title lang="tr">Oynat Bakalım</title>
+  </programme>
+  <programme start="20261227113000 +0000" stop="20261227123000 +0000" channel="turksatkablo-41">
+    <title lang="tr">Buzun Nabzı</title>
+  </programme>
+  <programme start="20261227123000 +0000" stop="20261227143000 +0000" channel="turksatkablo-41">
+    <title lang="tr">Çarkıfelek</title>
+  </programme>
+  <programme start="20261227143000 +0000" stop="20261227153000 +0000" channel="turksatkablo-41">
+    <title lang="tr">Oynat Bakalım</title>
+  </programme>
+  <programme start="20261227153000 +0000" stop="20261227170000 +0000" channel="turksatkablo-41">
+    <title lang="tr">Bizimkiler</title>
+  </programme>
+  <programme start="20261227170000 +0000" stop="20261227183000 +0000" channel="turksatkablo-41">
+    <title lang="tr">Kolpaçino Bomba</title>
+  </programme>
+  <programme start="20261227183000 +0000" stop="20261227213000 +0000" channel="turksatkablo-41">
+    <title lang="tr">İz Peşinde</title>
   </programme>
   <programme start="20261226210000 +0000" stop="20261226213000 +0000" channel="turksatkablo-42">
     <title lang="tr">-</title>
@@ -45447,20 +45447,14 @@
   <programme start="20261228204700 +0000" stop="20261228213300 +0000" channel="turksatkablo-40">
     <title lang="tr">Faraway Village</title>
   </programme>
-  <programme start="20261227210000 +0000" stop="20261227211500 +0000" channel="turksatkablo-41">
+  <programme start="20261227210000 +0000" stop="20261227213000 +0000" channel="turksatkablo-41">
     <title lang="tr">-</title>
   </programme>
-  <programme start="20261227211500 +0000" stop="20261228001500 +0000" channel="turksatkablo-41">
+  <programme start="20261227213000 +0000" stop="20261228001500 +0000" channel="turksatkablo-41">
     <title lang="tr">Bizimkiler</title>
   </programme>
-  <programme start="20261228001500 +0000" stop="20261228023000 +0000" channel="turksatkablo-41">
-    <title lang="tr">Bir Demet Tiyatro</title>
-  </programme>
-  <programme start="20261228023000 +0000" stop="20261228030000 +0000" channel="turksatkablo-41">
-    <title lang="tr">Buyur Bi De Burdan Bak</title>
-  </programme>
-  <programme start="20261228030000 +0000" stop="20261228040000 +0000" channel="turksatkablo-41">
-    <title lang="tr">Çok Güzel Hareketler Bunlar</title>
+  <programme start="20261228001500 +0000" stop="20261228040000 +0000" channel="turksatkablo-41">
+    <title lang="tr">Yabancı Sinema</title>
   </programme>
   <programme start="20261228040000 +0000" stop="20261228050500 +0000" channel="turksatkablo-41">
     <title lang="tr">8x8</title>
