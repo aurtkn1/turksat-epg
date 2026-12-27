@@ -1042,7 +1042,7 @@
     <title lang="tr">Güneşli Günler</title>
   </programme>
   <programme start="20261227143000 +0000" stop="20261227160000 +0000" channel="turksatkablo-22">
-    <title lang="tr">Yerli Dizi</title>
+    <title lang="tr">Kod Adı Kırlangıç</title>
   </programme>
   <programme start="20261227160000 +0000" stop="20261227170000 +0000" channel="turksatkablo-22">
     <title lang="tr">Ana Haber</title>
@@ -1351,7 +1351,7 @@
     <title lang="tr">Geçmişe Yürüyen Adam</title>
   </programme>
   <programme start="20261227100000 +0000" stop="20261227120000 +0000" channel="turksatkablo-30">
-    <title lang="tr">Yabancı Sinema</title>
+    <title lang="tr">Lila ve Eve: İntikam Meleği</title>
   </programme>
   <programme start="20261227120000 +0000" stop="20261227135000 +0000" channel="turksatkablo-30">
     <title lang="tr">Yabancı Sinema</title>
@@ -1744,7 +1744,7 @@
     <title lang="tr">Kürsüden Gönüllere</title>
   </programme>
   <programme start="20261227100000 +0000" stop="20261227110000 +0000" channel="turksatkablo-36">
-    <title lang="tr">Tarım Akademisi</title>
+    <title lang="tr">Belgesel</title>
   </programme>
   <programme start="20261227110000 +0000" stop="20261227123000 +0000" channel="turksatkablo-36">
     <title lang="tr">Nazar Boncuğu</title>
@@ -1891,7 +1891,7 @@
     <title lang="tr">Birlikte Keyifli</title>
   </programme>
   <programme start="20261227113000 +0000" stop="20261227130000 +0000" channel="turksatkablo-38">
-    <title lang="tr">Aşkın Krallığı</title>
+    <title lang="tr">A United Kingdom</title>
   </programme>
   <programme start="20261227130000 +0000" stop="20261227134000 +0000" channel="turksatkablo-38">
     <title lang="tr">Başka Beyin</title>
@@ -2398,7 +2398,7 @@
     <title lang="tr">Reklam</title>
   </programme>
   <programme start="20261227100000 +0000" stop="20261227104500 +0000" channel="turksatkablo-44">
-    <title lang="tr">Keyifli Bahçeler</title>
+    <title lang="tr">Her Şeyi Konuşalım</title>
   </programme>
   <programme start="20261227104500 +0000" stop="20261227112000 +0000" channel="turksatkablo-44">
     <title lang="tr">Reklam</title>
@@ -20263,7 +20263,7 @@
     <title lang="tr">Güneşli Günler</title>
   </programme>
   <programme start="20261227143000 +0000" stop="20261227160000 +0000" channel="turksatkablo-900">
-    <title lang="tr">Yerli Dizi</title>
+    <title lang="tr">Kod Adı Kırlangıç</title>
   </programme>
   <programme start="20261227160000 +0000" stop="20261227170000 +0000" channel="turksatkablo-900">
     <title lang="tr">Ana Haber</title>
